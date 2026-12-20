@@ -1,65 +1,295 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T07:36:31-05:00",
-  "week": "2026-W50",
+  "generated_at": "2026-12-19T21:58:05-05:00",
+  "week": "2026-W51",
   "itineraries": [
     {
-      "id": "2026-W50-chapel-hill-friday-artwalk",
-      "date": "2026-12-11",
-      "anchor_city": "Chapel Hill",
-      "title": "Chapel Hill & Carrboro Friday: campus history, the planetarium, 2nd Friday ArtWalk and a Cat's Cradle show",
-      "theme": "UNC history and stars in the afternoon, the Ackland's late ArtWalk hours, and a free-to-low-cost music night in Carrboro",
-      "drive_time": "About 30 mi / 40-45 min from downtown Raleigh, 12 mi / 20 min from downtown Durham. Franklin St. stops are walkable; Cat's Cradle is 1.5 mi west in Carrboro. Blackwood Farm Park is about 8 mi north on NC-86. Drive times are estimates from straight-line distance; no routing service was used.",
+      "id": "2026-W51-cary-sunday-lanterns",
+      "date": "2026-12-20",
+      "anchor_city": "Cary",
+      "title": "Downtown Cary Sunday: historic walking tour, holiday market at The Mayton, bluegrass jam and the Chinese Lantern Festival",
+      "theme": "A walkable downtown Cary day ending under the lanterns at Koka Booth",
+      "drive_time": "About 10 mi / 20 min from downtown Raleigh, 20 mi / 30 min from Durham. Academy St stops are walkable; Koka Booth Amphitheatre is about 2-3 mi southwest of downtown Cary. Drive times are estimates from straight-line distance; no routing service was used.",
       "weather": {
         "summary": "Sunny",
-        "temp_f": 54
+        "temp_f": 52
       },
-      "cost_range": "Most stops free or unpriced; ArtWalk and curator's tour free; meals about $35-$60 per person",
-      "overview": "A sunny, cold Friday (high near 54°F, clear and about 27°F after dark) built around Franklin Street and the Ackland's 2nd Friday late hours.",
+      "cost_range": "Walking tour $15; market and jam free entry; Lantern Festival ticket price not listed in our data; meals about $30-$55 per person",
+      "overview": "Sunny and cool (high near 52°F). Brunch and the holiday market share one building (The Mayton), the walking tour starts a block away, and dinner on E Chatham St is a short drive from the Lantern Festival.",
       "schedule": {
         "morning": [],
         "afternoon": [
           {
-            "time": "2:00 PM",
-            "title": "Carolina History Tour",
-            "event_id": "af49991e1975",
-            "location": "Chapel Hill",
-            "price": "unknown",
-            "notes": "Meeting point is on the event page. Info: https://calendar.unc.edu/event/carolina-history-tour-9632"
+            "time": "12:00 PM",
+            "title": "Cary Downtown Historic Guided Walking Tour",
+            "event_id": "43e5f9ec1d23",
+            "location": "114 South Academy Street, Cary, NC 27511",
+            "price": "$15",
+            "notes": "One-hour guided walk of downtown Cary history; outdoors. Book: https://www.trianglewalkingtours.com/ Info: https://thetriangleweekender.com/event/cary-downtown-historic-guided-walking-tour/2026-12-20/"
           },
           {
             "time": "3:00 PM",
-            "title": "We Are Stars",
-            "event_id": "392f81c5fd46",
-            "location": "Chapel Hill",
+            "title": "Holiday Market at The Mayton",
+            "event_id": "4d280eef844b",
+            "location": "301 S Academy St., Cary, NC 27511",
             "price": "unknown",
-            "notes": "Morehead Planetarium dome show; buy timed tickets from the planetarium. Info: https://moreheadplanetarium.org/calendar/we-are-stars-232/"
+            "notes": "20+ local vendors in the Park Room and heated Terrace at The Mayton. Book: https://www.peckandplume.com/whats-new/holiday-market-at-the-mayton/ Info: https://thetriangleweekender.com/event/holiday-market-at-the-mayton/"
+          },
+          {
+            "time": "4:00 PM",
+            "title": "Bluegrass Open Jam",
+            "event_id": "ff44a82311c1",
+            "location": "Bond Brothers Eastside, Cary",
+            "price": "Free",
+            "notes": "Free open bluegrass jam; drop in for part of the 4-7 PM window before dinner. Info: https://triangleonthecheap.com/bond-brothers-eastside-cary/"
+          }
+        ],
+        "evening": [
+          {
+            "time": "6:15 PM",
+            "title": "North Carolina Chinese Lantern Festival",
+            "event_id": "24c46b0c87c3",
+            "location": "Koka Booth Amphitheatre, Cary",
+            "price": "unknown",
+            "notes": "Outdoor lantern displays, 6-10 PM. Ticket price not listed in our data; check the venue before going. Info: https://triangleonthecheap.com/discounts-nc-chinese-lantern-festival-cary/"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "Peck & Plume (at The Mayton)",
+          "city": "Cary",
+          "vegan_dish": "Unverified: no item on the Sat-Sun brunch menu carries the VG (vegan) label. The separate desserts menu lists APPLE GALETTE (VG) $10, but it is not stated that desserts are served at brunch.",
+          "vegetarian_dish": "CHILAQUILES VERDES (NF, GF, V) — labeled vegetarian",
+          "price": "Chilaquiles Verdes $15; Avocado Toast (NF, V) $14",
+          "url": "https://www.peckandplume.com/menus/",
+          "notes": "301 S Academy St, Cary, NC 27511 (same building as the Holiday Market). Own site: Sunday 8am-2pm, brunch Sat-Sun 8am-2pm. Legend: V = vegetarian, VG = vegan. Site says reservations are strongly encouraged. No holiday notice found."
+        },
+        {
+          "slot": "lunch",
+          "place": "Bosphorus Restaurant",
+          "city": "Cary",
+          "vegan_dish": "Hummus — labeled Vegetarian only, not labeled vegan; listed as pureed chickpeas, garlic, olive oil, lemon juice, cumin, salt",
+          "vegetarian_dish": "Falafel — labeled Vegetarian; chickpeas, parsley, cilantro, onions, spices, with tahini sauce and tomatoes",
+          "price": "Lunch menu: Hummus $8.95; Falafel $8.50 (dinner menu from 2 PM: Hummus $9.95, Falafel $10.75)",
+          "url": "https://www.bosphorus-nc.com/lunchmenu",
+          "notes": "329-A N. Harrison Ave, Cary, NC 27513 (north of downtown; short drive). Own site: Sunday lunch 12-2 PM, dinner 2-8 PM. Arrive right after the walking tour (ends 1 PM) to catch lunch pricing. Menu uses a Vegetarian icon only; no vegan labels."
+        },
+        {
+          "slot": "dinner",
+          "place": "Himalayan Nepali Cuisine",
+          "city": "Cary",
+          "vegan_dish": "Govi Maunchurian — labeled 'Vegan.' (batter-fried cauliflower sauteed with Nepalese herbs and sauce; an appetizer)",
+          "vegetarian_dish": "Matar Paneer — listed under 'Vegetarian Dishes with Rice' (green peas and cheese in tomato-onion cream sauce)",
+          "price": "Govi Maunchurian 8.99; Matar Paneer $15.99",
+          "url": "https://himalayannepalicuisine.com/menu/",
+          "notes": "746-A East Chatham Street, Cary, NC 27511. Own site: Sunday 11 AM-3 PM and 5-9 PM (closed Tuesday). Sit down at 5:00 to reach the Lantern Festival by about 6:15. Other labeled-vegan items: Nepali Style Chili Potato $7.99, Vegetable Pakora $6.99, Plain Roti $3.00. The site's 'Top Menu Items' block shows some different prices than the full menu."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Walking tour (noon)",
+          "good_weather": "Take the guided historic walking tour from 114 S Academy St as planned.",
+          "rain": "Skip the tour and go straight to the Holiday Market in The Mayton's Park Room and heated Terrace."
+        },
+        {
+          "leg": "Evening",
+          "good_weather": "NC Chinese Lantern Festival at Koka Booth Amphitheatre, 6-10 PM (outdoors).",
+          "rain": "Steve Byrne stand-up at Raleigh Improv in Cary, 6 PM (indoor; book at https://www.ticketweb.com/event/steve-byrne-raleigh-improv-tickets/14369604?pl=raleighimprov&REFID=raleighWP). Eat earlier or after the show."
+        }
+      ],
+      "practical_notes": [
+        "Suggested departure from Raleigh: about 9:30 AM for a 10:00 brunch at Peck & Plume, which recommends reservations.",
+        "Downtown Cary parking near Academy St was not checked for this date.",
+        "Lantern Festival ticket price and parking are not in our data; check the Koka Booth listing before going.",
+        "Forecast is sunny with a high near 52°F; the lantern walk is after dark, so bring a warm layer."
+      ],
+      "event_ids": [
+        "43e5f9ec1d23",
+        "4d280eef844b",
+        "ff44a82311c1",
+        "24c46b0c87c3",
+        "7921bc57a8ac"
+      ]
+    },
+    {
+      "id": "2026-W51-hillsborough-sunday-burwell",
+      "date": "2026-12-20",
+      "anchor_city": "Hillsborough",
+      "title": "Hillsborough Sunday: gingerbread Homes for the Holidays, Really Really Free Market, Burwell School holiday tours and A Christmas Carol at Yonder",
+      "theme": "Small-town holiday stroll along Churton and King Streets: galleries, a historic house in holiday dress and a Dickens reading over cocktails",
+      "drive_time": "About 40 mi / 45-50 min from downtown Raleigh, 14 mi / 20 min from downtown Durham. Every stop is within walking distance on Churton, King and Margaret Lane; Gold Park is a short walk from downtown. Drive times are estimates from straight-line distance; no routing service was used.",
+      "weather": {
+        "summary": "Sunny",
+        "temp_f": 52
+      },
+      "cost_range": "Nearly all stops free; meals about $30-$50 per person",
+      "overview": "A sunny, cool Sunday (high near 52°F) built on free downtown Hillsborough stops: the gingerbread village, two holiday art shows, the last day of the Burwell School holiday tours and a free live reading of A Christmas Carol.",
+      "schedule": {
+        "morning": [
+          {
+            "time": "10:45 AM",
+            "title": "Homes For the Holidays: A Gingerbread Tradition",
+            "event_id": "f57e7a46f262",
+            "location": "Downtown Hillsborough, NC, Hillsborough",
+            "price": "unknown",
+            "notes": "Gingerbread displays around downtown; all-day listing with no posted hours. Book: https://www.hillsboroughchamber.com/homes-for-the-holidays/ Info: https://thetriangleweekender.com/event/homes-for-the-holidays-a-gingerbread-tradition/2026-12-20/"
+          }
+        ],
+        "afternoon": [
+          {
+            "time": "12:00 PM",
+            "title": "Hillsborough Really Really Free Market",
+            "event_id": "fd044fed786a",
+            "location": "Gold Park, Hillsborough",
+            "price": "Free",
+            "notes": "Free swap market, noon-2 PM, outdoors at Gold Park. Info: https://triangleonthecheap.com/hillsborough-really-really-free-market/"
+          },
+          {
+            "time": "1:30 PM",
+            "title": "The Art of Giving",
+            "event_id": "f4722965ed5d",
+            "location": "Hillsborough Gallery of Arts 121 N. Churton St., Hillsborough, NC 27278",
+            "price": "Free",
+            "notes": "Hillsborough Gallery of Arts members' holiday show, noon-4 PM. Book: http://www.HillsboroughGallery.com Info: https://thetriangleweekender.com/event/the-art-of-giving-3/2026-12-20/"
+          },
+          {
+            "time": "2:00 PM",
+            "title": "Winter’s Gifts, a curated show featuring artwork by local artists",
+            "event_id": "5d8fe60506c5",
+            "location": "121 W Margaret Lane, Hillsborough, NC 27278",
+            "price": "Free",
+            "notes": "Curated winter show at Margaret Lane Gallery; hours not listed in our data. Book: https://www.margaretlanegallery.com Info: https://thetriangleweekender.com/event/winters-gifts-a-curated-show-featuring-artwork-by-local-artists/2026-12-20/"
+          },
+          {
+            "time": "2:45 PM",
+            "title": "Holiday Tours at Keckly Burwell",
+            "event_id": "c9d523439bb4",
+            "location": "319 North Churton Street, Hillsborough, NC 27278",
+            "price": "unknown",
+            "notes": "Holiday tours 1-4 PM; the listing runs 12/5-12/20, so this is the final day. Listing says free. Info: https://visithillsboroughnc.com/event/holiday-tours-at-keckly-burwell/2026-12-20/"
           }
         ],
         "evening": [
           {
             "time": "5:00 PM",
-            "title": "2nd Friday ArtWalk: Extended Museum Hours",
-            "event_id": "97ccbdc1a4b1",
-            "location": "Ackland Art Museum, 101 S. Columbia Street, Chapel Hill, NC 27514",
+            "title": "A Christmas Carol – Live Reading",
+            "event_id": "7a6ce7250d43",
+            "location": "114 W King St, Hillsborough, NC 27278",
             "price": "unknown",
-            "notes": "Galleries open late for the 2nd Friday ArtWalk. Info: https://events.ackland.org/event/2nd-friday-artwalk-extended-museum-hours-2/"
+            "notes": "Free admission per the organizer; Dickens' own abridged reading, 5-7 PM. Book: https://www.facebook.com/share/1E54ohxPKX/ Info: https://visithillsboroughnc.com/event/a-christmas-carol-live-reading/"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "Antonia's",
+          "city": "Hillsborough",
+          "vegan_dish": "Unverified: no vegan dish found. The menu has no vegan/vegetarian labels and every breakfast main lists eggs, dairy or meat.",
+          "vegetarian_dish": "Florentine (Benedict) — not labeled vegetarian on menu; spinach, mushrooms, garlic, 2 poached eggs, house-made hollandaise, with Parmesan fingerling potatoes and fruit; no meat listed",
+          "price": "Florentine $15.00; Fresh Belgian Waffle $15.50",
+          "url": "https://antoniashillsborough.com/hillsborough-antonia-s-restaurant-food-menu",
+          "notes": "101 North Churton Street, Hillsborough, NC 27278. Own site: breakfast Sunday 8 AM-3 PM. Holiday notice lists only Christmas Day closed and Christmas Eve open."
+        },
+        {
+          "slot": "lunch",
+          "place": "Weaver Street Market — Hillsborough (food bar)",
+          "city": "Hillsborough",
+          "vegan_dish": "Garlicky Chickpeas (this week's hot bar) — not labeled vegan/vegetarian; no ingredients listed, so vegan status unverified",
+          "vegetarian_dish": "Sitar India Vegetable Samosas & Tamarind Chutney (this week's hot bar) — not labeled vegetarian; no ingredients listed",
+          "url": "https://www.weaverstreetmarket.coop/food/food-bar-specials/",
+          "notes": "228 South Churton Street, Hillsborough, NC 27278. Own site: food bar Sat-Sun lunch/dinner 12-7:30 PM; store open daily 7 AM-9 PM. Holiday page lists changes only for Dec 24, Dec 25 and New Year's Day. No prices listed; menu may vary by store. Eat between the free market and the galleries."
+        },
+        {
+          "slot": "dinner",
+          "place": "Wooden Nickel Pub",
+          "city": "Hillsborough",
+          "vegan_dish": "PAZ'S EDAMAME — not labeled vegan on menu; tossed in Old Bay or kosher salt (a starter, not a main)",
+          "vegetarian_dish": "DRAGON DANCE POWER BOWL SALAD — not labeled vegetarian on menu; edamame, carrots, purple cabbage, mandarin oranges, crispy wontons, cucumbers, ancient grains, sesame-ginger dressing; no meat listed",
+          "price": "Paz's Edamame 7.5; Dragon Dance Power Bowl Salad 14",
+          "url": "https://www.thewnp.com/s/wnp_9126.pdf",
+          "notes": "113 N Churton St, Hillsborough, NC 27278. Own site (https://www.thewnp.com/menu): Sun 11am-11pm, kitchen closes one hour before the pub. The menu offers a house veggie patty substitute on any burger (ingredients not listed). Chalkboard specials change. Backup: Antonia's dinner Tue-Sun 4-9 PM (Manicotti Spinaci e Zucca Violina $22, meat-free but unlabeled)."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Midday (Gold Park market)",
+          "good_weather": "Really Really Free Market outdoors at Gold Park, noon-2 PM.",
+          "rain": "Spend the time indoors at the Hillsborough Gallery of Arts and Margaret Lane Gallery instead."
+        },
+        {
+          "leg": "Morning (gingerbread stroll)",
+          "good_weather": "Walk downtown to see the Homes for the Holidays gingerbread displays.",
+          "rain": "Shorten the stroll and go straight to breakfast at Antonia's."
+        }
+      ],
+      "practical_notes": [
+        "Suggested departure from Raleigh: about 9:15 AM via I-40 W and I-85 S to exit 164 (estimate).",
+        "Downtown Hillsborough parking was not checked for this date.",
+        "The Burwell School holiday tours end today (listing: 12/5-12/20).",
+        "Forecast sunny, high near 52°F; it will be cold after dark when you leave Yonder."
+      ],
+      "event_ids": [
+        "f57e7a46f262",
+        "fd044fed786a",
+        "f4722965ed5d",
+        "5d8fe60506c5",
+        "c9d523439bb4",
+        "7a6ce7250d43"
+      ]
+    },
+    {
+      "id": "2026-W51-chapel-hill-monday-hoops",
+      "date": "2026-12-21",
+      "anchor_city": "Chapel Hill",
+      "title": "Chapel Hill Monday: Southern Village markets, Tar Heel women's basketball and Dr. Bacon at Local 506",
+      "theme": "Two last-minute holiday markets in Southern Village, an afternoon Carolina basketball game and a roots-funk show on Franklin Street",
+      "drive_time": "About 30 mi / 40-45 min from downtown Raleigh, 12 mi / 20 min from downtown Durham. Southern Village is about 2.5 mi south of Franklin St on US 15-501; Carmichael Arena and Local 506 are near Franklin St. Drive times are estimates from straight-line distance; no routing service was used.",
+      "weather": {
+        "summary": "Sunny",
+        "temp_f": 61
+      },
+      "cost_range": "Markets free; basketball and concert ticket prices not listed in our data; meals about $35-$55 per person",
+      "overview": "A sunny, mild Monday (high near 61°F). Morning and lunch in Southern Village, an afternoon game on campus, then dinner and a show a block apart on W Franklin St.",
+      "schedule": {
+        "morning": [
+          {
+            "time": "11:00 AM",
+            "title": "Chapel Hill Really Really Free Market",
+            "event_id": "e5055f2601a5",
+            "location": "Southern Village, Chapel Hill",
+            "price": "Free",
+            "notes": "Free swap market, 11 AM-1 PM, outdoors. Info: https://triangleonthecheap.com/chapel-hill-really-really-free-market/"
+          }
+        ],
+        "afternoon": [
+          {
+            "time": "2:00 PM",
+            "title": "In the Nick of Time: Holiday Market",
+            "event_id": "1bbc136d1e97",
+            "location": "712 Market Street, Chapel Hill, NC 27516",
+            "price": "Free",
+            "notes": "Free; rotating vendors, 2-5 PM, a short walk from the free market. Book: https://www.rocksandacid.com/events?utm_source=triangleweekender&utm_medium=listing&utm_campaign=holiday-market-1219&utm_content=event-listing Info: https://thetriangleweekender.com/event/in-the-nick-of-time-holiday-market/2026-12-21/"
           },
           {
-            "time": "6:00 PM",
-            "title": "Tour: Curator’s Tour of “Laughing Matters”",
-            "event_id": "74623cc97534",
-            "location": "Ackland Art Museum, 101 S. Columbia Street, Chapel Hill, NC 27514",
-            "price": "Free",
-            "notes": "Info: https://events.ackland.org/event/12-11-tour-curators-tour-of-laughing-matters/"
-          },
+            "time": "4:00 PM",
+            "title": "North Carolina Women's Basketball vs Norfolk State",
+            "event_id": "be6960b1a414",
+            "location": "Carmichael Arena, Chapel Hill",
+            "price": "unknown",
+            "notes": "Ticket price not listed in our data; check goheels.com. Info: https://admin.goheels.com/calendar.aspx?game_id=27118&sport_id=15"
+          }
+        ],
+        "evening": [
           {
             "time": "8:00 PM",
-            "title": "The Onlies + Tatiana Hargreaves",
-            "event_id": "b02dc44b5c8b",
-            "location": "Cat’s Cradle Back Room, 300 E Main St., Carrboro, North Carolina",
+            "title": "Dr. Bacon with Sugaree String Society",
+            "event_id": "b691b933a4c7",
+            "location": "506 West Franklin Street, Chapel Hill, NC 27516",
             "price": "unknown",
-            "notes": "Back Room show at Cat's Cradle; price not listed on the venue page. Info: https://catscradle.com/event/the-onlies-tatiana-hargreaves/cats-cradle-back-room/carrboro-north-carolina/"
+            "notes": "Doors 7 PM; price not listed in our data. Book: https://www.etix.com/ticket/p/82358690/drbacon-with-sugaree-string-society-chapel-hill-local-506?partner_id=100 Info: https://local506.com/event/dr-bacon-with-sugaree-string-society/local-506/"
           }
         ]
       },
@@ -68,602 +298,377 @@
           "slot": "breakfast",
           "place": "Carolina Coffee Shop",
           "city": "Chapel Hill",
-          "vegan_dish": "AVOCADO TOAST",
-          "vegetarian_dish": "EGGS JENNIFER",
+          "vegan_dish": "AVOCADO TOAST — not labeled vegan on menu; sliced avocado on toasted bread with arugula salad and lemon (eggs are an optional add-on; bread/butter ingredients not stated, so vegan unverified)",
+          "vegetarian_dish": "EGGS JENNIFER — not labeled vegetarian on menu; poached eggs, avocado, sauteed spinach, tomato, hollandaise on an English muffin; no meat listed",
           "price": "Avocado Toast $13; Eggs Jennifer $12",
           "url": "https://www.carolinacoffeeshop.com/s/fall-2026-brunch-menu_-CCS.pdf",
-          "notes": "138 East Franklin Street, Chapel Hill, NC 27514. Hours every day 8am-3pm. Not labeled vegan on menu: Avocado Toast is sliced avocado on toasted bread with arugula salad and lemon (bread ingredients unknown; do not add eggs). Eggs Jennifer = poached eggs, avocado, spinach, tomato, hollandaise (meat-free, not labeled)."
+          "notes": "138 East Franklin Street, Chapel Hill, NC 27514. Own site: every day 8am-3pm. No holiday notice. Menu has no vegan/vegetarian labels."
         },
         {
           "slot": "lunch",
-          "place": "Mediterranean Deli, Bakery & Catering",
+          "place": "Xolos Cocina Mexicana (Southern Village)",
           "city": "Chapel Hill",
-          "vegan_dish": "Falafel (vegetarian, vegan)",
-          "vegetarian_dish": "Spanakopita (vegetarian)",
-          "url": "https://mediterraneandeli.squarespace.com/chapel-hill/catering/catering-menu-chapel-hill",
-          "notes": "410 W Franklin St, Chapel Hill, NC 27516. Own site shows open daily 11am-9pm. Dishes and vegan/vegetarian tags come from the restaurant's own Chapel Hill catering menu (the dine-in 'Our Menu' page shows no items); deli case availability may differ. No prices shown."
+          "vegan_dish": "Vegano Taco — no V/VG legend on the menu; roasted carrots, sweet potato and radish in chipotle glaze with corn relish, black beans, tomato, guacamole (the catering version is labeled 'Vegan Taco Tray')",
+          "vegetarian_dish": "Xolos Bowl with Portobello — not labeled vegetarian; quinoa, queso fresco, spring mix, avocado, cauliflower, broccoli, pickled onion",
+          "price": "Not listed for these two dishes; lunch-menu Street Tacos $10.00 / $10.50",
+          "url": "https://eatxolos.com/food-menu",
+          "notes": "300 Market Street, Suite #124, Chapel Hill, NC 27516 (Southern Village). Own site: Sun-Thu 11 AM-9 PM; lunch menu Mon-Fri 11 AM-2 PM. Unverified whether the main-menu Vegano Taco and Xolos Bowl are served during the lunch window. No holiday notice."
         },
         {
           "slot": "dinner",
-          "place": "Lantern",
+          "place": "Mediterranean Deli",
           "city": "Chapel Hill",
-          "vegan_dish": "Korean-Style Fried Cauliflower",
-          "vegetarian_dish": "Pea Shoot & Scallion Dumplings",
-          "price": "Korean-Style Fried Cauliflower $14; Pea Shoot & Scallion Dumplings $14",
-          "url": "https://www.lanternrestaurant.com/menus",
-          "notes": "423 West Franklin St, Chapel Hill, NC 27516. Dinner 5-9pm Tue-Sat (closed Sun-Mon). Menu marks 'vegan' and '(V)' (V undefined, read as vegetarian). Clara's Salad ($14) also labeled vegan. Backup: Oakleaf, 310 E Main St Carrboro, dinner Mon-Sat from 5pm, unlabeled meat-free tagliolini ai funghi $24. Dinner between the curator's tour (ends 7 PM) and the 8 PM show."
+          "vegan_dish": "Build Your Own Falafel Pita (Classic Falafel) — not labeled vegan; falafel with lettuce, tomato, parsley, house tahini on a kosher organic pita (pita ingredients unverified)",
+          "vegetarian_dish": "Veggie Gyro — not labeled vegetarian; hummus, mixed garden vegetables, tabouli, feta",
+          "url": "https://mediterraneandeli.com/-menu",
+          "notes": "410 W Franklin St, Chapel Hill, NC 27516, about a block from Local 506. Own site (https://mediterraneandeli.com/chapel-hill): open daily 11 AM-9 PM. The online menu shows no prices. The only explicitly vegan menu item is the Gluten-Free Vegan Brownie."
         }
       ],
       "alternatives": [
         {
+          "leg": "Morning (Southern Village free market)",
+          "good_weather": "Really Really Free Market outdoors, 11 AM-1 PM.",
+          "rain": "Skip it and browse the indoor holiday market at Rocks and Acid (712 Market St) from 2 PM."
+        },
+        {
           "leg": "Evening",
-          "good_weather": "Drive out NC-86 for A Living Nativity at Blackwood Farm Park (6:30 PM, free, outdoors; forecast clear, about 27°F).",
-          "rain": "Stay at the Ackland for the full ArtWalk hours (until 9 PM) instead."
+          "good_weather": "Dr. Bacon with Sugaree String Society at Local 506, 8 PM.",
+          "rain": "Same plan works in rain. Basketball alternative: UNC men vs The Citadel at the Smith Center, 8 PM (event 2026-12-21, https://admin.goheels.com/calendar.aspx?game_id=27176&sport_id=5)."
         }
       ],
       "practical_notes": [
-        "Downtown Chapel Hill street parking is metered; the Wallace Deck on E. Rosemary St. is the closest garage to the Ackland (not checked for this date).",
-        "The Living Nativity alternative is outdoors after dark in sub-freezing temperatures; dress for 27°F.",
-        "Lantern dinner hours per its site: Tue-Sat 5-9 PM."
+        "Suggested departure from Raleigh: about 8:15 AM for a 9:00 breakfast on Franklin St, then drive 2.5 mi to Southern Village.",
+        "Campus and Franklin St parking for the 4 PM game was not checked; a weeknight game may fill nearby decks.",
+        "Basketball and concert ticket prices are not in our data; buy from goheels.com and Local 506 (etix link above).",
+        "Forecast sunny, high near 61°F."
       ],
       "event_ids": [
-        "af49991e1975",
-        "392f81c5fd46",
-        "97ccbdc1a4b1",
-        "74623cc97534",
-        "b02dc44b5c8b",
-        "fb33ad3c73f9"
+        "e5055f2601a5",
+        "1bbc136d1e97",
+        "be6960b1a414",
+        "b691b933a4c7",
+        "ee1cbf7db02b"
       ]
     },
     {
-      "id": "2026-W50-cary-friday-fenton",
-      "date": "2026-12-11",
-      "anchor_city": "Cary",
-      "title": "Downtown Cary and Fenton Friday: two screenings at The Cary, Mistletoe Sip n Stroll, DeRay Davis at the Improv",
-      "theme": "Indoor film afternoon downtown, holiday stroll and stand-up at Fenton in the evening",
-      "drive_time": "About 10 mi / 20 min from downtown Raleigh. The Cary is downtown on E. Chatham St.; Fenton and the Raleigh Improv are about 3 mi north. Drive times are estimates from straight-line distance; no routing service was used.",
+      "id": "2026-W51-durham-tuesday-lights",
+      "date": "2026-12-22",
+      "anchor_city": "Durham",
+      "title": "Durham Tuesday: Nick of Time market, Festibull of Lights, Indie Strings B-Side concert and Weird Windows",
+      "theme": "Downtown Durham's last holiday market of the year, a light show at the ballpark, a free orchestra concert and a late Indian dinner",
+      "drive_time": "About 25 mi / 30-35 min from downtown Raleigh, 12 mi / 20 min from Chapel Hill. Durham Central Park, the Armory and DBAP are all within about 0.7 mi downtown; Monuts is on Ninth St, about 1.5 mi west. Drive times are estimates from straight-line distance; no routing service was used.",
       "weather": {
         "summary": "Sunny",
-        "temp_f": 54
+        "temp_f": 62
       },
-      "cost_range": "Screenings unpriced on the theater page (check listing); DeRay Davis $45.73; meals about $40-$70 per person",
-      "overview": "A sunny, cold Friday (high near 54°F) that keeps every leg indoors or under Fenton's holiday lights.",
+      "cost_range": "Market and concert free; Festibull of Lights $12; meals about $35-$60 per person",
+      "overview": "A sunny, mild Tuesday (high near 62°F). The day starts late with brunch on Ninth Street and lunch downtown, then stays downtown from 3 PM: market, ballpark lights, a free concert and dinner after.",
       "schedule": {
         "morning": [],
         "afternoon": [
           {
-            "time": "1:00 PM",
-            "title": "Josephine",
-            "event_id": "81090b6c56ab",
-            "location": "The Cary, 122 EAST CHATHAM, CARY,",
-            "price": "unknown",
-            "notes": "Screening at The Cary; ticket price not shown on the event page. Info: https://thecarytheater.com/event/josephine-5/the-cary/cary/"
-          },
-          {
-            "time": "4:00 PM",
-            "title": "George Michael: The Faith Tour",
-            "event_id": "434c78d0607a",
-            "location": "The Cary, 122 EAST CHATHAM, CARY,",
-            "price": "unknown",
-            "notes": "Music documentary screening. Info: https://thecarytheater.com/event/george-michael-the-faith-tour/the-cary/cary/"
+            "time": "3:00 PM",
+            "title": "Nick of Time Last Minute Market",
+            "event_id": "c09e6fff7724",
+            "location": "501 Foster St, Durham, NC 27701",
+            "price": "Free",
+            "notes": "Durham Craft Market and Durham Farmers' Market's final holiday market of the year, with a fire pit, 3-6 PM. Info: https://www.discoverdurham.com/events/nick-of-time-last-minute-market/"
           }
         ],
         "evening": [
           {
-            "time": "5:00 PM",
-            "title": "Mistletoe Sip n Stroll 2026",
-            "event_id": "2b9856355f36",
-            "location": "21 Fenton Main St, 21 Fenton Main Street, Cary, NC 27511",
-            "price": "unknown",
-            "notes": "Info: https://www.eventbrite.com/e/mistletoe-sip-n-stroll-2026-tickets-1997715746575"
+            "time": "5:30 PM",
+            "title": "Festibull of Lights",
+            "event_id": "c09cb2d1f280",
+            "location": "409 Blackwell St, Durham, NC 27701",
+            "price": "$12",
+            "notes": "Light displays at the ballpark, 5:30-9 PM. Book: https://www.ticketmaster.com/festibull-of-lights-tickets/artist/3826149 Info: https://triangleonthecheap.com/festibull-of-lights-durham-bulls-athletic-park/"
           },
           {
             "time": "7:00 PM",
-            "title": "DeRay Davis",
-            "event_id": "ad90ff407385",
-            "location": "Raleigh Improv, 1224 Parkside Main Street, Cary, NC 27519",
-            "price": "$45.73",
-            "notes": "Raleigh Improv is in Cary, at Fenton. Info: https://improv.com/raleigh/comic/deray+davis/"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "La Farm Bakery - Cary Downtown",
-          "city": "Cary",
-          "url": "https://www.lafarmbakery.com/bakeries-and-cafes/nc-cary-downtown",
-          "notes": "220 W Chatham St, Cary, NC 27511. Open daily 7am-5pm. Own site links its menu only to Toast ordering (order.toasttab.com/online/la-farm-downtown), which returned 403, so no dishes verified. Alternative: Peck & Plume (301 S Academy St) breakfast Mon-Fri 7-10:30am / brunch Sat-Sun 8am-2pm, AVOCADO TOAST (NF, V) $14; no VG-labeled breakfast item."
-        },
-        {
-          "slot": "lunch",
-          "place": "Peck & Plume (The Mayton)",
-          "city": "Cary",
-          "vegan_dish": "MAYTON BOWL (GF, DF, VG)",
-          "vegetarian_dish": "WARM HARVEST GRAIN BOWL (V)",
-          "price": "Mayton Bowl $13; Warm Harvest Grain Bowl $14",
-          "url": "https://www.peckandplume.com/menus/",
-          "notes": "301 S Academy St., Cary, NC 27511. Lunch Mon-Fri 11am-2pm (weekends are brunch 8am-2pm). VG = vegan, V = vegetarian labels on menu. Dinner Mon-Thu 5-9pm, Fri-Sat 5-10pm also has CRISPY TOFU (VG, GF, NF) $21."
-        },
-        {
-          "slot": "dinner",
-          "place": "Academy Street Bistro",
-          "city": "Cary",
-          "vegetarian_dish": "Vegetarian Medley (GF) (V)",
-          "price": "Vegetarian Medley $29",
-          "url": "https://www.academystreetbistro.com/dinner",
-          "notes": "200 S. Academy St., Cary, NC. Hours Mon-Thu 11am-9pm, Fri-Sat 11am-9:30pm, Sun closed. No vegan-labeled dish; (V) undefined on menu. Address not shown on own site (taken from Visit Raleigh listing). Eat between the 4 PM screening and the 7 PM show, or graze at the Sip n Stroll."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Evening",
-          "good_weather": "Walk Fenton's shops during the Mistletoe Sip n Stroll before the show.",
-          "rain": "All legs are indoors; skip the stroll and go straight to the Improv."
-        }
-      ],
-      "practical_notes": [
-        "Downtown Cary has free public lots near The Cary (not checked for this date).",
-        "Fenton has garage parking next to the Improv.",
-        "DeRay Davis price is from the Improv listing and may include fees."
-      ],
-      "event_ids": [
-        "81090b6c56ab",
-        "434c78d0607a",
-        "2b9856355f36",
-        "ad90ff407385"
-      ]
-    },
-    {
-      "id": "2026-W50-hillsborough-friday-makers",
-      "date": "2026-12-11",
-      "anchor_city": "Hillsborough",
-      "title": "Hillsborough Friday: raku clay workshop, Burwell School holiday tour, Occoneechee turtle talk, felting night",
-      "theme": "Hands-on craft workshops bookending a historic-house holiday tour and a state natural area program",
-      "drive_time": "About 40 mi / 45-50 min from downtown Raleigh, 14 mi / 20 min from Durham. Churton St. stops are walkable; Occoneechee Mountain is 1.5 mi west of downtown. Drive times are estimates from straight-line distance; no routing service was used.",
-      "weather": {
-        "summary": "Sunny",
-        "temp_f": 54
-      },
-      "cost_range": "Raku workshop $90; felting workshop $80; tour and park program unpriced; meals about $35-$55 per person",
-      "overview": "A sunny, cold Friday (high near 54°F) in Hillsborough's historic district, with two ticketed maker workshops at Margaret Lane Gallery's annex.",
-      "schedule": {
-        "morning": [
-          {
-            "time": "10:00 AM",
-            "title": "Decorative Raku Clay with Coy Quakenbush (VAST 5D)",
-            "event_id": "8362452d79fa",
-            "location": "Margaret Lane Gallery Annex/F-Stop 2, 302 W Corbin Street, Hillsborough, 27278",
-            "price": "$90",
-            "notes": "Registration required; check the listing for seats. Info: https://thetriangleweekender.com/event/decorative-raku-clay-with-coy-quakenbush-vast-5d/"
-          }
-        ],
-        "afternoon": [
-          {
-            "time": "11:00 AM",
-            "title": "Holiday Tours at Keckly Burwell",
-            "event_id": "c392c19f3606",
-            "location": "Elizabeth Keckley Center at the Burwell School, 319 North Churton Street, Hillsborough, NC 27278",
-            "price": "unknown",
-            "notes": "Runs 11 AM-4 PM; drop in after lunch. Info: https://visithillsboroughnc.com/event/holiday-tours-at-keckly-burwell/2026-12-11/"
+            "title": "B-Side Holiday Concert from Indie Strings",
+            "event_id": "5095523613b4",
+            "location": "Durham Armory @ 212 Foster St, Durham, NC 27701",
+            "price": "Free",
+            "notes": "Free Indie Strings Orchestra holiday concert, 7-8:30 PM. Book: https://www.indiestrings.com Info: https://thetriangleweekender.com/event/b-side-holiday-concert-from-indie-strings/"
           },
           {
-            "time": "12:00 PM",
-            "title": "Turtle-y Awesome Turtle Superpowers",
-            "event_id": "c22224af36e7",
-            "location": "Occoneechee Mountain State Natural Area, 625 Virginia Cates Road, Hillsborough, NC 27278",
-            "price": "unknown",
-            "notes": "Ranger program at Occoneechee Mountain State Natural Area. Info: https://www.ncparks.gov/state-parks/occoneechee-mountain-state-natural-area"
-          }
-        ],
-        "evening": [
-          {
-            "time": "6:00 PM",
-            "title": "Felted Vessel with Eliza Murphy (VAST 9)",
-            "event_id": "d4025f3524ce",
-            "location": "Margaret Lane Gallery Annex/F-Stop 2, 302 W Corbin Street, Hillsborough, 27278",
-            "price": "$80",
-            "notes": "Registration required. Info: https://thetriangleweekender.com/event/felted-vessel-with-eliza-murphy-vast-9/"
+            "time": "8:30 PM",
+            "title": "Weird Windows",
+            "event_id": "7d83d9cbc570",
+            "location": "Downtown Durham (various locations), Durham",
+            "price": "Free",
+            "notes": "Free art in downtown storefront windows, 5-9 PM; walk it on the way to dinner. Info: https://triangleonthecheap.com/weird-windows/"
           }
         ]
       },
       "food": [
         {
           "slot": "breakfast",
-          "place": "Weaver Street Market - Hillsborough (breakfast bar)",
-          "city": "Hillsborough",
-          "vegetarian_dish": "Scrambled Eggs",
-          "url": "https://www.weaverstreetmarket.coop/?p=54",
-          "notes": "228 S. Churton St, Hillsborough, NC 27278. Hillsborough food bar: breakfast Mon-Fri 7-10:30am, Sat-Sun 7am-12pm. No vegan/vegetarian labels; breakfast list also has Oatmeal, Brunch Potatoes, Biscuit & Bagel Sandwiches. Page says availability varies by store. Address from Visit Chapel Hill listing."
+          "place": "Monuts",
+          "city": "Durham",
+          "vegan_dish": "Build-your-own: Bagel with Tofutti, Avocado and Tomato — not labeled vegan on menu (an assembly of listed components; bagel ingredients unverified)",
+          "vegetarian_dish": "Turkish Eggs and Avocado — not labeled vegetarian; focaccia, za'atar butter, zhug-marinated kale, avocado, lemon-garlic yogurt, honey harissa, fried egg; no meat listed",
+          "price": "Turkish Eggs and Avocado $13; Bagel $3.00 + Tofutti $2 + Avocado $2 + Tomato $1",
+          "url": "https://www.monutsdonuts.com/menu",
+          "notes": "1002 Ninth Street, Durham, NC 27705 (Ninth St, not downtown). Own site: full menu Tue-Fri 7 AM-4 PM. Holiday hours not found. Menu says not all ingredients are listed; no labels."
         },
         {
           "slot": "lunch",
-          "place": "The Village Diner & Pizza",
-          "city": "Hillsborough",
-          "url": "https://villagedinerpizza.com/wp-content/uploads/2026/12/VDP_menus-combined.pdf",
-          "notes": "600 West King Street, Hillsborough, NC 27278. Site hours Tue 8am-1:30pm, Wed-Sun 8am-8:30pm. Menu PDF is image-only (no extractable text) so no dishes verified. Fallback: Weaver Street Market Hillsborough hot bar, lunch/dinner Mon-Fri 10:30am-7:30pm, Sat-Sun 12-7:30pm, lists Garlicky Chickpeas and Sitar India Vegetable Samosas & Tamarind Chutney (unlabeled). Fallback with verified dishes: Weaver Street Market's food bar on S. Churton St."
+          "place": "Luna Rotisserie & Empanadas",
+          "city": "Durham",
+          "vegan_dish": "Chili Braised Jack Fruit (GF, V+) — labeled vegan; with choice of two sides (e.g. Black Beans & Coconut Rice, V+)",
+          "vegetarian_dish": "Chili-lime Glazed Cauliflower (V) — labeled vegetarian; fried cauliflower, chili-lime glaze, cilantro, pepita peanut quinoa crunch",
+          "price": "Chili Braised Jack Fruit 16; Chili-lime Glazed Cauliflower 11",
+          "url": "https://www.lunarotisserie.com/s/Durham-Food-Spring-2026-4.pdf",
+          "notes": "112 W Main St, Durham, NC 27701. Own site (https://www.lunarotisserie.com/hours): open seven days, 11am-9pm. Legend: V = vegetarian, V+ = vegan. The linked menu PDF is labeled Spring 2026, so items may have changed. No holiday notice."
         },
         {
           "slot": "dinner",
-          "place": "The Nomad",
-          "city": "Hillsborough",
-          "vegan_dish": "CHANA MASALA (GF/VG)",
-          "vegetarian_dish": "SAMOSAS (2PC)",
-          "price": "Chana Masala $19; Samosas $10",
-          "url": "https://thenomadnc.com/menu",
-          "notes": "122 West King Street, Hillsborough, NC 27278. Hours Mon-Tue 5-9pm, Wed-Fri 5-10pm, Sat 4-10pm, Sun closed. VG appears to mean vegan (not defined on page). Samosas carry a leaf symbol that is undefined; meat-free but not explicitly labeled vegetarian. Backup: Pizza Cornicione, 230 S Nash St, Wed-Sat 4:30-9pm, Sun 4:30-8pm, Margherita $17 (unlabeled). After the felting workshop ends at 9 PM the Nomad kitchen may be closing (Fri 5-10 PM per its site); eat before 6 PM or go straight after."
+          "place": "Viceroy",
+          "city": "Durham",
+          "vegan_dish": "Chana Masala (GF, V) — labeled vegan (Viceroy's legend: V = vegan); chickpeas in onion-tomato sauce, served with rice",
+          "vegetarian_dish": "Anjeer Kofta (GFr, Veg) — labeled vegetarian; fig, potato and paneer dumplings in onion-cashew sauce, served with rice",
+          "price": "Chana Masala $18; Anjeer Kofta $21",
+          "url": "https://www.viceroydurham.com/dinnermenu",
+          "notes": "335 West Main Street, Durham, NC 27701. Own site: Sun-Thu 5-10 PM, so a dinner after the 8:30 PM concert end works. Other labeled options: Sarson Ka Saag $19 (GF, V), Tandoori Mushrooms $16 (Veg). No holiday notice."
         }
       ],
       "alternatives": [
         {
-          "leg": "Afternoon",
-          "good_weather": "Walk the Occoneechee Mountain loop trail after the turtle program.",
-          "rain": "Stay downtown: spend longer at the Burwell School tour and browse Churton St. galleries."
+          "leg": "Afternoon (outdoor market)",
+          "good_weather": "Nick of Time Last Minute Market outdoors at Durham Central Park, 3-6 PM.",
+          "rain": "Not expected (sunny). If it rains, go to the indoor Durham Food Hall area or go straight to Viceroy for an early 5 PM dinner and skip the market."
+        },
+        {
+          "leg": "Evening (Festibull of Lights)",
+          "good_weather": "Walk the Festibull of Lights at DBAP from 5:30 PM.",
+          "rain": "Skip the lights and look at Weird Windows from under storefront awnings after the concert."
         }
       ],
       "practical_notes": [
-        "Margaret Lane Gallery Annex/F-Stop 2 is at 302 W Corbin St.",
-        "Both workshops are paid and limited; book ahead.",
-        "Free street parking along Churton and King Streets (not checked for this date)."
+        "Suggested departure from Raleigh: about 9:00 AM for breakfast on Ninth St; then drive downtown for lunch at Luna and park once for the afternoon.",
+        "Downtown Durham parking was not checked for this date.",
+        "Festibull of Lights tickets ($12) via Ticketmaster (link above)."
       ],
       "event_ids": [
-        "8362452d79fa",
-        "c392c19f3606",
-        "c22224af36e7",
-        "d4025f3524ce"
+        "c09e6fff7724",
+        "c09cb2d1f280",
+        "5095523613b4",
+        "7d83d9cbc570"
       ]
     },
     {
-      "id": "2026-W50-raleigh-saturday-holiday",
-      "date": "2026-12-12",
+      "id": "2026-W51-raleigh-wednesday-nutcracker",
+      "date": "2026-12-23",
       "anchor_city": "Raleigh",
-      "title": "Downtown Raleigh Saturday: Moore Square Winterfaire, Carolina Ballet's Nutcracker, NCMA Winter Lantern Walk, The Seafarer",
-      "theme": "Free holiday market, matinee ballet, lantern walk at the art museum park, and Burning Coal's Christmas Eve drama",
-      "drive_time": "Moore Square, Memorial Auditorium, Bida Manda and Burning Coal are all within about 1 mi of each other downtown; NCMA's Museum Park is about 5 mi west (15 min). Drive times are estimates from straight-line distance; no routing service was used.",
+      "title": "Rainy-day downtown Raleigh: Gallery C, Carolina Ballet's Nutcracker and the NC Symphony's Candlelight Christmas",
+      "theme": "An all-indoor day built around two holiday performances at the Martin Marietta Center",
+      "drive_time": "Downtown Raleigh is the origin. About 25 mi / 30-35 min from Durham, 10 mi / 20 min from Cary. Gallery C is on N Blount St about 1.3 mi from Martin Marietta Center; Irregardless is about 1 mi west of it. Drive times are estimates from straight-line distance; no routing service was used.",
       "weather": {
-        "summary": "Sunny",
-        "temp_f": 54
+        "summary": "Rain Showers",
+        "temp_f": 69
       },
-      "cost_range": "Winterfaire and Lantern Walk free; Nutcracker $35-$135; The Seafarer $5-$30; meals about $50-$80 per person",
-      "overview": "A sunny Saturday (high near 54°F, mostly cloudy and about 33°F after dark) mixing outdoor holiday events with two indoor shows.",
+      "cost_range": "Gallery free; Nutcracker $35-$135; NC Symphony price not listed in our data; meals about $35-$55 per person",
+      "overview": "Rain showers and unusually warm (high near 69°F). Everything is indoors: a morning at Gallery C, the 2 PM Nutcracker, a Lebanese dinner around the corner and the evening Candlelight Christmas in Meymandi Concert Hall.",
       "schedule": {
         "morning": [
           {
             "time": "11:00 AM",
-            "title": "Moore Square Winterfaire",
-            "event_id": "6996c8452949",
-            "location": "Moore Square, 201 S. Blount Street, Raleigh, NC 27601",
+            "title": "Venice: New Paintings by Bert Sult",
+            "event_id": "06a31216b250",
+            "location": "540 N. Blount St., Raleigh, NC 27604",
             "price": "Free",
-            "notes": "Free; makers, food trucks and a beer garden. Runs 11 AM-9 PM. Info: https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1"
+            "notes": "Free; watercolor exhibition, gallery hours 11 AM-4:30 PM per listing. Book: https://galleryc.net/exhibits/venice-new-paintings-by-bert-sult/ Info: https://raleighmag.com/event/venice-new-paintings-by-bert-sult/2026-12-23/"
           }
         ],
         "afternoon": [
           {
             "time": "2:00 PM",
             "title": "‘The Nutcracker’",
-            "event_id": "94abbe0bb7fa",
-            "location": "Raleigh Memorial Auditorium, 2 East South Street, Raleigh, 27601",
+            "event_id": "9b1f50401a06",
+            "location": "2 East South Street, Raleigh, NC 27601",
             "price": "$35 – $135",
-            "notes": "Carolina Ballet matinee at Raleigh Memorial Auditorium (Martin Marietta Center). Info: https://thetriangleweekender.com/event/the-nutcracker/2026-12-12/1/"
+            "notes": "Matinee in Raleigh Memorial Auditorium. Book: https://carolinaballet.com/program/the-nutcracker/ Info: https://thetriangleweekender.com/event/the-nutcracker/2026-12-23/1/"
           }
         ],
         "evening": [
           {
-            "time": "4:30 PM",
-            "title": "Winter Lantern Walk",
-            "event_id": "664f60cbcf06",
-            "location": "Museum Park, Ellipse, 2110 Blue Ridge Rd, Raleigh, NC",
-            "price": "Free",
-            "notes": "Free; drive 15 min west to NCMA's Museum Park. Info: https://ncartmuseum.org/event/winter-lantern-walk/"
-          },
-          {
             "time": "7:30 PM",
-            "title": "The Seafarer",
-            "event_id": "1031581237b1",
-            "location": "Burning Coal Theatre (Murphey School Auditorium), 224 Polk St, Raleigh, NC 27604",
-            "price": "$5 – $30",
-            "notes": "Burning Coal at the Murphey School Auditorium, Oakwood. Info: https://burningcoal.org/season-30/the-seafarer/"
+            "title": "NC Symphony: A Candlelight Christmas",
+            "event_id": "d3193bb4f3ff",
+            "location": "2 East South Street, Raleigh, NC 27601",
+            "price": "unknown",
+            "notes": "NC Symphony and Raleigh Youth Choir by candlelight. Price not listed in our data. Book: https://www.ticketmaster.com/event/2D0064C57D848365 Info: https://www.martinmariettacenter.com/events/detail/a-candlelight-christmas"
           }
         ]
       },
       "food": [
         {
           "slot": "breakfast",
-          "place": "Irregardless Cafe (brunch)",
+          "place": "The Morning Times",
           "city": "Raleigh",
-          "vegan_dish": "Tofu Chorizo Scramble",
-          "vegetarian_dish": "Huevos Rancheros",
-          "price": "Tofu Chorizo Scramble $17; Huevos Rancheros $18",
-          "url": "https://www.irregardless.com/menu",
-          "notes": "901 W Morgan St, Raleigh, NC 27603. Brunch Sat + Sun 10am-2:30pm only (weekday lunch Tue-Fri 11am-2:30pm). Menu uses VG/VEG labels; fetch extraction matched labels to dish names heuristically (Tofu Chorizo Scramble VG,GF; Huevos Rancheros VEG,GF). Just west of downtown core."
+          "vegan_dish": "Hummus Veggie Wrap — not labeled vegan on menu; hummus, marinated cucumbers, carrots, tomatoes, avocado, greens, balsamic vinaigrette (wrap ingredients not stated, so vegan unconfirmed)",
+          "vegetarian_dish": "Avocado Toast — not labeled vegetarian on menu; multigrain bread, diced potatoes, house guacamole, tomato, cotija; no meat listed",
+          "price": "Hummus Veggie Wrap $11.00; Avocado Toast $7.50",
+          "url": "https://www.morningtimes-raleigh.com/menus",
+          "notes": "10 E. Hargett St, Raleigh, NC 27601. Own site: Mon-Sun 7 AM-6 PM, kitchen closes 5 PM; all items served daily 7 AM-5 PM. Holiday notice covers only Christmas Eve (7 AM-6 PM) and Christmas Day (closed); Dec 23 regular hours assumed."
         },
         {
           "slot": "lunch",
-          "place": "Sitti Authentic Lebanese",
+          "place": "Irregardless",
           "city": "Raleigh",
-          "vegan_dish": "Falafel Wrap",
-          "vegetarian_dish": "Eggplant Kabobs",
-          "price": "Falafel Wrap $13.95; Eggplant Kabobs $14.95",
-          "url": "https://www.sitti-raleigh.com/menu/lunch",
-          "notes": "135 S. Wilmington Street, Raleigh, NC 27601. Lunch menu labels vegan / vegetarian items. Lunch hours not shown on site. Site notes closing 8pm Christmas Eve, closed Christmas Day (outside Dec 11-17 window). Sitti is a block from Moore Square."
+          "vegan_dish": "Irregardless Salad (GF, VG) — labeled vegan; spring mix, red onion, radish, carrot, crispy chickpea, lemon tahini dressing",
+          "vegetarian_dish": "Farmer's Market Linguine (VEG, VO) — labeled vegetarian, vegan option; zucchini, squash, spinach, tomato, onion, pesto cream sauce",
+          "price": "Irregardless Salad 11; Farmer's Market Linguine 14 (weekday lunch prices)",
+          "url": "https://www.irregardless.com/menu",
+          "notes": "901 W Morgan St, Raleigh, NC 27603. Own site: weekday lunch Tue-Fri 11am-2:30pm. Legend: VEG vegetarian, VG vegan, VO vegan option. Its holiday page mentions 'Wednesday, December 24th', which matches 2025, not 2026; Dec 23 is not mentioned, so regular Wednesday lunch hours are assumed. Leave by 1:30 PM to make the 2 PM curtain."
         },
         {
           "slot": "dinner",
-          "place": "Bida Manda",
+          "place": "Sitti",
           "city": "Raleigh",
-          "vegan_dish": "Dad's Simple Fried Rice (vegetables, vegan)",
-          "vegetarian_dish": "Manda Amphone's Curry, Pumpkin (GF/V)",
-          "price": "Dad's Simple Fried Rice $23.90; Manda Amphone's Curry (pumpkin) $25.90",
-          "url": "https://www.bidamanda.com/menu",
-          "notes": "222 South Blount Street, Raleigh, NC 27601. Hours from homepage: Mon-Sat 5-10pm, Sun 5-9pm. Legend: V = Vegetarian; vegan items marked '(vegan)'. Bida Manda opens at 5 PM; a 5:45 table fits between the Lantern Walk and the 7:30 curtain."
+          "vegan_dish": "Falafel with Vegetables — labeled gluten-free, vegan; chickpea patties, roasted seasonal vegetables, tahini",
+          "vegetarian_dish": "Eggplant Kabobs — labeled gluten-free, vegetarian; eggplant, squash and zucchini skewers over moujedra and sauteed kale",
+          "price": "Falafel with Vegetables $16.95; Eggplant Kabobs $16.95",
+          "url": "https://www.sitti-raleigh.com/menu/dinner",
+          "notes": "135 S. Wilmington St, Raleigh, NC 27601, about 0.3 mi from Meymandi. Own site: Sun-Thu 11 AM-9 PM; 2026 holiday hours close 8 PM Christmas Eve and closed Christmas Day; Dec 23 regular hours. Sit down by 5:45 PM for the 7:30 concert."
         }
       ],
       "alternatives": [
         {
-          "leg": "Afternoon",
-          "good_weather": "Stay at the Winterfaire, then take the 1 PM NCMA Public Tour before the Lantern Walk.",
-          "rain": "Swap the Nutcracker for Holiday Pops with the NC Symphony at Meymandi Concert Hall (3 PM, from $34)."
+          "leg": "Getting around",
+          "good_weather": "If the showers clear, walk the 0.3 mi between Sitti and Meymandi Concert Hall.",
+          "rain": "Drive or rideshare between Gallery C, Irregardless and the Martin Marietta Center; all stops are indoors."
         },
         {
           "leg": "Evening",
-          "good_weather": "Lantern Walk in Museum Park (outdoors, 4:30-6:30 PM).",
-          "rain": "Skip the park and take an earlier dinner downtown before The Seafarer."
+          "good_weather": "NC Symphony Candlelight Christmas, 7:30 PM, Meymandi Concert Hall.",
+          "rain": "Alternative: Christmas with The Embers feat. Craig Woolard at the Rialto, 7:30 PM, $19.80-$88.50 (event ca4147349f8a, https://therialto.com/event/christmas-with-the-embers-feat-craig-woolard-4/the-rialto-theatre/)."
         }
       ],
       "practical_notes": [
-        "Downtown city decks near Moore Square and the Martin Marietta Center charge event rates on show days (not checked).",
-        "Irregardless brunch runs Sat-Sun 10 AM-2:30 PM per its site.",
-        "The Lantern Walk is free; check the NCMA page for any timed-entry requirement."
+        "Suggested start: about 9:30 AM breakfast on Hargett St.",
+        "Parking near Martin Marietta Center for back-to-back shows was not checked; allow extra time in the rain.",
+        "Nutcracker tickets: https://carolinaballet.com/program/the-nutcracker/. Symphony tickets: Ticketmaster link above.",
+        "Forecast: rain showers, high near 69°F; bring an umbrella."
       ],
       "event_ids": [
-        "6996c8452949",
-        "94abbe0bb7fa",
-        "664f60cbcf06",
-        "1031581237b1",
-        "8c8b40fd6dcf",
-        "a915d91b8330"
+        "06a31216b250",
+        "9b1f50401a06",
+        "d3193bb4f3ff",
+        "ca4147349f8a"
       ]
     },
     {
-      "id": "2026-W50-pittsboro-saturday-studios",
-      "date": "2026-12-12",
+      "id": "2026-W51-pittsboro-boxing-day",
+      "date": "2026-12-26",
       "anchor_city": "Pittsboro",
-      "title": "Pittsboro Saturday: farmers market, Hewitt Pottery kiln opening, Chatham Artists Guild studio tour, Fearrington tastings, live music at The Plant",
-      "theme": "Rural Chatham County studios and markets, a bookstore author talk and free wine at Fearrington, and live music into the evening",
-      "drive_time": "About 35 mi / 45 min from downtown Raleigh, 17 mi / 25 min from Chapel Hill. Chatham Mills and The Plant are in town; Fearrington Village is 8 mi north; Hewitt Pottery and the studio tour are rural drives. Drive times are estimates from straight-line distance; no routing service was used.",
+      "title": "Pittsboro Boxing Day: Chatham Mills Farmers Market, free wine tasting at Fearrington, Boxing Day @ The Plant and piano dinner at The Sycamore",
+      "theme": "A slow post-Christmas Saturday in Chatham County: market, tasting, community gathering and live piano with dinner",
+      "drive_time": "About 35 mi / 45-50 min from downtown Raleigh, 18 mi / 25-30 min from Chapel Hill. Fearrington Village is about 8 mi north of downtown Pittsboro on US 15-501; The Plant (Lorax Ln) is about 2 mi east of downtown. Drive times are estimates from straight-line distance; no routing service was used.",
       "weather": {
         "summary": "Sunny",
-        "temp_f": 54
+        "temp_f": 52
       },
-      "cost_range": "Market, kiln opening, studio tour, author talk and tastings unpriced/free to attend; meals about $30-$55 per person",
-      "overview": "A sunny Saturday (high near 54°F) driving between Chatham County studios, with a mostly cloudy, cold evening.",
+      "cost_range": "Market and wine tasting free entry; Boxing Day @ The Plant price not listed; dinner about $40-$60 per person; total meals about $70-$95 per person",
+      "overview": "A sunny, cool Saturday the day after Christmas (high near 52°F). Holiday hours are the main risk: none of the chosen restaurants posts anything for Dec 26, so confirm before driving out.",
       "schedule": {
         "morning": [
           {
             "time": "10:00 AM",
             "title": "Chatham Mills Farmers Market",
-            "event_id": "32c330a4ec8e",
-            "location": "Chatham Mills, 480 Hillsboro Street, Pittsboro, NC 27312",
+            "event_id": "805d9bc15431",
+            "location": "480 Hillsboro Street, Pittsboro, NC 27312",
             "price": "unknown",
-            "notes": "Winter hours 10 AM-1 PM. Info: https://visitpittsboro.com/event/chatham-mills-farmers-market-2/2026-12-12/"
-          },
-          {
-            "time": "10:00 AM",
-            "title": "Hewitt Pottery Winter Kiln Opening",
-            "event_id": "8b35901b9fa6",
-            "location": "Mark Hewitt Pottery, 424 Johnny Burke Rd, Pittsboro, NC 27312",
-            "price": "unknown",
-            "notes": "Runs 10 AM-5 PM. Info: https://visitpittsboro.com/event/hewitt-pottery-winter-kiln-opening/2026-12-12/"
-          },
-          {
-            "time": "11:00 AM",
-            "title": "Walter Bennett, Sayla is My Name, in conversation with Marjorie Hudson",
-            "event_id": "4765bf7b9b3d",
-            "location": "McIntyre’s Books, 220 Market Street, Pittsboro, NC 27312",
-            "price": "unknown",
-            "notes": "At McIntyre's Books in Fearrington Village. Info: https://visitpittsboro.com/event/walter-bennett-sayla-is-my-name-in-conversation-with-marjorie-hudson/"
+            "notes": "Winter hours 10 AM-1 PM, outdoors. Book: http://chathammillsfarmersmarket.com/ Info: https://visitpittsboro.com/event/chatham-mills-farmers-market-2/2026-12-26/"
           }
         ],
         "afternoon": [
           {
             "time": "1:00 PM",
-            "title": "Free Wine Tastings at The Belted Goat",
-            "event_id": "f88e223095d1",
-            "location": "The Belted Goat, Market Street, Pittsboro, North Carolina 27312",
+            "title": "Free Wine Tasting",
+            "event_id": "761fd3f2b16f",
+            "location": "210 Market St, Pittsboro, NC 27312",
             "price": "unknown",
-            "notes": "Fearrington Village, 1-3 PM. Info: https://visitpittsboro.com/event/free-wine-tastings-at-the-belted-goat/2026-12-12/"
+            "notes": "Free Saturday tasting at Galloway's, lower level of The Belted Goat, Fearrington Village, 1-3 PM. Book: https://fearrington.com/pages/calendar?_kx=YwACvMCBYE5oyAWElPcwK62VV4tZYJO7nVs5XSI4dF8rttZEF-gHCYJAI9hSghim.SYB4Vr Info: https://visitpittsboro.com/event/free-wine-tasting/2026-12-26/"
           },
           {
-            "time": "10:00 AM",
-            "title": "34th Annual Chatham Artists Guild Studio Tour",
-            "event_id": "2cb5b1e250f5",
-            "location": "Chatham Artists Guild, PO Box 1024, Pittsboro, NC 27312",
+            "time": "2:30 PM",
+            "title": "Boxing Day @ The Plant",
+            "event_id": "a355ffe0409b",
+            "location": "192 Lorax Lane, Pittsboro, NC 27312",
             "price": "unknown",
-            "notes": "Self-guided drive; studio map on the guild's site. Info: https://thetriangleweekender.com/event/chatham-artists-guild-studio-tour-3/2026-12-12/"
+            "notes": "Community and giving-back gathering, 2-6 PM. Book: https://www.theplantnc.com/event-details/boxing-day-the-plant Info: https://visitpittsboro.com/event/boxing-day-the-plant/"
           }
         ],
         "evening": [
           {
-            "time": "4:00 PM",
-            "title": "Live Music: Michael Lashawn",
-            "event_id": "73280f2d1f08",
-            "location": "The Plant, 220 Lorax Lane, Pittsboro, NC 27312",
-            "price": "unknown",
-            "notes": "The Plant, 4-7 PM. Info: https://visitpittsboro.com/event/89677/"
-          },
-          {
             "time": "6:00 PM",
             "title": "Live Piano Music at The Sycamore",
-            "event_id": "084da611c3a7",
-            "location": "The Sycamore at Chatham Mills, 480 Hillsboro Street, Suite 500, Pittsboro, NC 27312",
+            "event_id": "b86b5b6f6b25",
+            "location": "480 Hillsboro Street, Suite 500, Pittsboro, NC 27312",
             "price": "unknown",
-            "notes": "The Sycamore at Chatham Mills, 6-9 PM. Info: https://visitpittsboro.com/event/live-piano-music-at-the-sycamore/2026-12-12/"
+            "notes": "Live piano 6-9 PM during dinner service at The Sycamore. Book: https://thesycamoreatchathammills.com/events/ Info: https://visitpittsboro.com/event/live-piano-music-at-the-sycamore/2026-12-26/"
           }
         ]
       },
       "food": [
         {
           "slot": "breakfast",
-          "place": "Small B&B and Cafe",
+          "place": "The Belted Goat (Fearrington Village)",
           "city": "Pittsboro",
-          "vegan_dish": "GRANOLA",
-          "vegetarian_dish": "LEMON RICOTTA HOTCAKES",
-          "price": "Granola $8.95; Lemon Ricotta Hotcakes $7.95-$12.95",
-          "url": "https://smallcafebandb.com/menu.html",
-          "notes": "219 East Street, Pittsboro, NC 27312. Cafe hours: Wed-Fri 7:30am-2pm, Sat-Sun 8am-2pm, closed Mon-Tue. Not labeled vegan on menu: granola ingredients listed as oats, pecans, almonds, pumpkin seeds, maple syrup, coconut oil, vanilla, salt (what it is served with is not stated)."
+          "vegan_dish": "Fruit Salad — not labeled vegan on menu; pineapple, honeydew, cantaloupe, strawberries, blueberries",
+          "vegetarian_dish": "Veggie Rolled Omelet — not labeled vegetarian on menu; mushroom kale ragout, side green salad; no meat listed",
+          "price": "Fruit Salad 12; Veggie Rolled Omelet 15",
+          "url": "https://fearrington.com/pages/belted-goat",
+          "notes": "210 Market Street, Pittsboro, NC 27312 (Fearrington Village, about 8 mi from Chatham Mills). Own site: Wed-Sun 9 AM-5 PM, breakfast 9-11 AM. HOLIDAY HOURS FOR DEC 26 NOT VERIFIED. Eat at 9:00 and leave by 9:45 for the market."
         },
         {
           "slot": "lunch",
           "place": "The City Tap",
           "city": "Pittsboro",
-          "vegan_dish": "Tofu Banh Mi (choose sriracha mayo or sesame ginger vinaigrette to make it vegan)",
-          "vegetarian_dish": "Hummus Platter",
-          "price": "Tofu Banh Mi $10.75; Hummus Platter $9.00",
+          "vegan_dish": "Tofu Bánh Mì with sesame ginger vinaigrette — menu says choosing that dressing makes it vegan; grilled tofu, pickled carrots and jalapeños, cilantro, cucumber, hoagie roll",
+          "vegetarian_dish": "The Mediterranean — not labeled vegetarian; hummus on grilled pita, red onion, green peppers, feta, Texas Pete, olives and pepperoncini",
+          "price": "Tofu Bánh Mì $10.75; The Mediterranean $9.00",
           "url": "https://www.thecitytap.com/pittsboro-the-city-tap-food-menu",
-          "notes": "89B Hillsboro Street, Pittsboro, NC 27312. Site hours Mon-Thu 11:30am-9pm, Fri-Sat 11:30am-11pm, Sun 11:30am-9pm (also usable for dinner). Hummus Platter not labeled vegetarian. A HappyCow listing flags it as possibly closed (Mar 2025), but its own site still lists hours; confirm before routing. Confirm it is open before going: HappyCow flags it as possibly closed, though its own site lists hours."
+          "notes": "89B Hillsboro Street, Pittsboro, NC 27312, about 0.6 mi from Chatham Mills. Own site: Fri-Sat 11:30am-11pm, open seven days. HOLIDAY HOURS FOR DEC 26 NOT VERIFIED. Then about 15 min to Fearrington for the 1 PM tasting. Backup: Chatham Marketplace Co-op Café at Chatham Mills (Portobello Philly $9.00 with vegan mayo and vegan mozzarella); Dec 26 also not verified."
         },
         {
           "slot": "dinner",
-          "place": "Carolina Brewery - Pittsboro",
+          "place": "The Sycamore at Chatham Mills",
           "city": "Pittsboro",
-          "url": "https://carolinabrewery.com/pittsboro",
-          "notes": "120 Lowes Drive #100, Pittsboro, NC 27312. Hours Mon-Thu 11am-10pm, Fri 11am-11pm, Sat 10am-11pm, Sun 10am-10pm; lunch & dinner weekdays 11am-close, weekends 2:30pm-close. Menu items are not in the page HTML (only third-party ordering), so no dishes verified. Not downtown (Lowes Dr). Alternative: use The City Tap for dinner. No dishes verified on its site; The Sycamore at Chatham Mills (live piano) is the in-town alternative, menu not checked."
+          "vegan_dish": "Unverified: no menu item is labeled vegan. The site says the menu is easily adaptable for vegan eating; ask for a vegan adaptation (Grilled Broccolini side is a candidate, ingredients not listed).",
+          "vegetarian_dish": "Pan Seared Butternut Squash Ravioli — not labeled vegetarian; apple and tomato jam, Grana Padano, beurre monté; no meat listed (Grana Padano is traditionally made with animal rennet)",
+          "price": "Pan Seared Butternut Squash Ravioli 31; Grilled Broccolini 13",
+          "url": "https://thesycamoreatchathammills.com/menu/",
+          "notes": "480 Hillsboro St, Suite 500, Pittsboro, NC 27312. Own site: Tue-Sat 5-9 PM, closed Sun-Mon; live piano Tue and Thu-Sat. Holiday events are posted for Dec 23 and Dec 27 but nothing for Dec 26, so it is assumed open on regular Saturday hours. DEC 26 NOT EXPLICITLY CONFIRMED. Menu varies nightly; reserve ahead."
         }
       ],
       "alternatives": [
         {
-          "leg": "Morning",
-          "good_weather": "Start at the outdoor Chatham Mills Farmers Market.",
-          "rain": "Start indoors at Hewitt Pottery's kiln opening and McIntyre's Books."
+          "leg": "Morning (outdoor farmers market)",
+          "good_weather": "Chatham Mills Farmers Market outdoors, 10 AM-1 PM.",
+          "rain": "Not expected (sunny). If it rains, browse the Chatham Marketplace co-op inside Chatham Mills instead."
+        },
+        {
+          "leg": "Late afternoon",
+          "good_weather": "Stay at Boxing Day @ The Plant until about 5:30 PM.",
+          "rain": "Go back to Fearrington for Live Music at Galloway's featuring Andrew Ragsdale, 5-7 PM (event 4273e45c6efb, indoor), then dinner at The Sycamore."
         }
       ],
       "practical_notes": [
-        "The studio tour and Hewitt Pottery are on rural roads; plan the loop before leaving town.",
-        "Small B&B and Cafe opens 8 AM Saturdays per its site.",
-        "Free lot parking at Chatham Mills and Fearrington Village (not checked for this date)."
+        "Suggested departure from Raleigh: about 8:10 AM for a 9:00 breakfast at Fearrington (US 1 S / US 64 W, estimate).",
+        "Day after Christmas: call The Belted Goat, The City Tap and The Sycamore before going; none posts Dec 26 hours.",
+        "Parking at Chatham Mills, Fearrington and The Plant was not checked for this date.",
+        "Forecast sunny, high near 52°F."
       ],
       "event_ids": [
-        "32c330a4ec8e",
-        "8b35901b9fa6",
-        "4765bf7b9b3d",
-        "f88e223095d1",
-        "2cb5b1e250f5",
-        "73280f2d1f08",
-        "084da611c3a7"
-      ]
-    },
-    {
-      "id": "2026-W50-durham-sunday-market",
-      "date": "2026-12-13",
-      "anchor_city": "Durham",
-      "title": "Durham Sunday: Craft Holiday Market, Duke Chapel tour, Nasher open studio, doc screening, Geminids or Renée Elise Goldsberry",
-      "theme": "Downtown market and brunch, Duke's campus in the afternoon, a documentary at Fullsteam, and a meteor-shower night with an indoor rain plan",
-      "drive_time": "About 25 mi / 30 min from downtown Raleigh. Central Park, the Durham Hotel, Luna, Fullsteam and Bull City Burger are walkable downtown; Duke Chapel and the Nasher are 2 mi west; Eno River State Park is 8 mi northwest. Drive times are estimates from straight-line distance; no routing service was used.",
-      "weather": {
-        "summary": "Partly Sunny",
-        "temp_f": 62
-      },
-      "cost_range": "Market free; chapel tour and open studio unpriced; film $15; meals about $45-$70 per person",
-      "overview": "A partly sunny Sunday (high near 62°F) with showers and thunderstorms forecast after dark, so the evening carries an indoor alternative.",
-      "schedule": {
-        "morning": [
-          {
-            "time": "10:00 AM",
-            "title": "Durham Craft Holiday Market",
-            "event_id": "bde24fdbc7ec",
-            "location": "Durham Central Park, 501 Foster Street, Durham, NC 27701",
-            "price": "Free",
-            "notes": "Free; the market's biggest show of the year, 10 AM-3 PM. Info: https://durhamcentralpark.org/upcoming-event/durham-craft-holiday-market/"
-          }
-        ],
-        "afternoon": [
-          {
-            "time": "12:15 PM",
-            "title": "Public Tour of Duke Chapel",
-            "event_id": "40a6dede711e",
-            "location": "Duke Chapel",
-            "price": "unknown",
-            "notes": "Info: https://calendar.duke.edu/"
-          },
-          {
-            "time": "1:00 PM",
-            "title": "Second Sundays: Open Studio",
-            "event_id": "b021e339ffe4",
-            "location": "The Nasher Museum of Art at Duke University, 2001 Campus Drive, Durham, NC 27705",
-            "price": "unknown",
-            "notes": "Drop-in art-making at the Nasher. Info: https://nasher.duke.edu/event/open-studio-dec-13/"
-          }
-        ],
-        "evening": [
-          {
-            "time": "4:30 PM",
-            "title": "Film Screening: WTO/99",
-            "event_id": "f351adce7e3e",
-            "location": "Fullsteam ATC, 320 Blackwell St #101, Durham, 27701",
-            "price": "$15",
-            "notes": "Part of Fullsteam's 'Doc the Halls' film day. Info: https://downtowndurham.com/event/film-screening-wto-99/"
-          },
-          {
-            "time": "7:00 PM",
-            "title": "Winter Stargazing: The Geminids",
-            "event_id": "9adfce2972e0",
-            "location": "Eno River State Park - Fews Ford Access & Visitor Center, 6101 Cole Mill Rd. , Durham , NC  27705",
-            "price": "unknown",
-            "notes": "Ranger-led; outdoors at Eno River State Park. Info: https://www.ncparks.gov/state-parks/eno-river-state-park"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "The Durham Hotel (Coffee Bar brunch)",
-          "city": "Durham",
-          "vegan_dish": "Classic Buttermilk Pancakes - vegan pancakes available on request (+$2)",
-          "vegetarian_dish": "Cast Iron Huevos Enfrijolados",
-          "price": "Classic Buttermilk Pancakes $12 (+$2 vegan); Cast Iron Huevos Enfrijolados $16",
-          "url": "https://www.thedurham.com/brunch",
-          "notes": "315 E. Chapel Hill St, Durham, NC 27701. Brunch Sat-Sun 10:30am-2pm. No dietary legend on menu; vegan option is a request modification (served with whipped butter by default, ask to omit). Huevos Enfrijolados not labeled vegetarian (black beans, baked eggs, cotija, avocado). Brunch at The Durham Hotel, a block from the market."
-        },
-        {
-          "slot": "lunch",
-          "place": "Luna Rotisserie & Empanadas",
-          "city": "Durham",
-          "vegan_dish": "Chili Braised Jack Fruit (GF, V+)",
-          "vegetarian_dish": "Chili-lime Glazed Cauliflower (V)",
-          "price": "Chili Braised Jack Fruit $16 (with two sides); Chili-lime Glazed Cauliflower $11",
-          "url": "https://www.lunarotisserie.com/s/Durham-Food-Spring-2026-4.pdf",
-          "notes": "112 W Main St, Durham, NC 27701. Hours page: Durham open 7 days 11am-9pm. Menu legend: V = Vegetarian, V+ = Vegan. Menu PDF is titled Spring 2026, may not be the current seasonal menu. Late lunch after the Nasher, before the 4:30 screening."
-        },
-        {
-          "slot": "dinner",
-          "place": "Bull City Burger and Brewery",
-          "city": "Durham",
-          "vegan_dish": "Three Bean Burger",
-          "vegetarian_dish": "Joan Jett Veggie Burger",
-          "price": "Three Bean Burger $9.50+; Joan Jett Veggie Burger $11.50",
-          "url": "https://www.bullcityburgerandbrewery.com/menu.html",
-          "notes": "107 E. Parrish St., Ste. 105, Durham, NC 27701. Hours Mon-Thu 11:11am-9:30pm, Fri-Sat 11:11am-10pm, Sun 11:11am-9pm. Menu uses (v) and v+ without a legend; Three Bean Burger described as vegan (order on vegan bun +$1 or lettuce wrap). Viceroy and Mateo menus were image-only so could not be verified. Next door to Fullsteam's downtown district; eat after the film."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Evening",
-          "good_weather": "Winter Stargazing: The Geminids at Eno River State Park (7 PM).",
-          "rain": "Forecast is Showers And Thunderstorms; go to Duke Arts' An Evening with Renée Elise Goldsberry at Page Auditorium (7 PM) instead."
-        }
-      ],
-      "practical_notes": [
-        "Durham Central Park has street and lot parking on Foster and Hunt Streets (not checked for this date).",
-        "Duke Chapel tours are free and open to the public per the listing.",
-        "The Durham Hotel brunch runs Sat-Sun 10:30 AM-2 PM; vegan pancakes are an on-request change."
-      ],
-      "event_ids": [
-        "bde24fdbc7ec",
-        "40a6dede711e",
-        "b021e339ffe4",
-        "f351adce7e3e",
-        "9adfce2972e0",
-        "360733078018"
+        "805d9bc15431",
+        "761fd3f2b16f",
+        "a355ffe0409b",
+        "b86b5b6f6b25",
+        "4273e45c6efb"
       ]
     }
   ]
