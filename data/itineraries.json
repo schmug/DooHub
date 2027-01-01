@@ -1,540 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:20:17-05:00",
-  "week": "2026-W52",
+  "generated_at": "2026-12-31T07:28:34-05:00",
+  "week": "2026-W53",
   "itineraries": [
     {
-      "id": "2026-W52-durham-market-lights",
-      "date": "2026-12-26",
-      "anchor_city": "Durham",
-      "title": "Downtown Durham the day after Christmas: winter market, history walk and the FestiBull of Lights",
-      "theme": "A mostly walkable downtown day that ends under the ballpark lights",
-      "drive_time": "About 25 mi / 30-35 min from downtown Raleigh. Drive times are straight-line estimates; no routing service was used.",
-      "weather": {
-        "summary": "Mostly Sunny",
-        "temp_f": 50
-      },
-      "cost_range": "Market free entry; tour $15; FestiBull $12-$13; meals about $40-$60 per person",
-      "overview": "Forecast: Mostly Sunny, high near 50°F. Start at the farmers' winter market, take a historian-led walk after lunch, then see the storefront windows and the light display at the ballpark.",
-      "schedule": {
-        "morning": [
-          {
-            "time": "9:00 AM",
-            "title": "DFM Winter Market",
-            "event_id": "8c6a1cde1ae4",
-            "location": "Durham Central Park, 501 Foster Street, Durham, NC 27701",
-            "price": "Free",
-            "notes": "Farmers' market winter hours, 9 AM-noon; the Durham Craft Market runs at the same park at the same time. Info: https://durhamcentralpark.org/events/"
-          }
-        ],
-        "afternoon": [
-          {
-            "time": "2:00 PM",
-            "title": "Downtown Durham Historian-Guided Tour",
-            "event_id": "0f638f436b39",
-            "location": "Lucky Strike Tower, 334 Blackwell St, Durham, NC 27701",
-            "price": "$15",
-            "notes": "One-hour outdoor walking tour. Info: https://downtowndurham.com/event/downtown-durham-historian-guided-tour/2026-12-26/"
-          }
-        ],
-        "evening": [
-          {
-            "time": "5:00 PM",
-            "title": "Weird Windows",
-            "event_id": "d877e38e1382",
-            "location": "Downtown Durham (various locations), Durham",
-            "price": "Free",
-            "notes": "Self-guided window displays around downtown, 5-9 PM. Info: https://triangleonthecheap.com/weird-windows/"
-          },
-          {
-            "time": "6:15 PM",
-            "title": "FestiBull of Lights",
-            "event_id": "016e887ec784",
-            "location": "Durham Bulls Athletic Park, 409 Blackwell St, Durham, NC 27701",
-            "price": "$13, $12 in advance. Tickets required for all guests 3 and up.",
-            "notes": "Walk-through light display. Allow about an hour before a late dinner. Info: https://www.discoverdurham.com/events/festibull-of-lights/"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "The Durham Hotel (Coffee Bar weekend brunch)",
-          "city": "Durham",
-          "vegan_dish": "Classic Buttermilk Pancakes, vegan version (menu: 'vegan pancakes available on request +$2')",
-          "vegetarian_dish": "Farmer's Omelet (eggs, heirloom cherry tomatoes, spinach, mushrooms, avocado, goat cheese, breakfast potatoes; meatless as described, not labelled vegetarian)",
-          "price": "Pancakes $12 (+$2 vegan); Farmer's Omelet $14",
-          "url": "https://www.thedurham.com/coffee-bar/brunch/",
-          "notes": "315 E. Chapel Hill St, Durham 27701. Sat brunch 10:30am-2pm. Site promotes New Year's events only; no holiday notice found for Dec 26."
-        },
-        {
-          "slot": "lunch",
-          "place": "Queeny's",
-          "city": "Durham",
-          "vegan_dish": "Veggie Wrap (labelled VN: roasted roots, grilled onions, charred Napa cabbage, white bean hummus, spicy balsamic glaze, pita)",
-          "vegetarian_dish": "Adult Grilled Cheese & Tomato Bisque (labelled V)",
-          "price": "Veggie Wrap $13; Grilled Cheese & Bisque $12",
-          "url": "https://www.queenysdurham.com/menu",
-          "notes": "321 E. Chapel Hill St Suite 100, Durham 27701. Open every day 11:45am-2am (21+ after 10pm). Menu image is dated October 2026. no holiday notice found."
-        },
-        {
-          "slot": "dinner",
-          "place": "Rose's Noodles, Dumplings & Sweets",
-          "city": "Durham",
-          "vegan_dish": "House Made Belt Noodles with Wok Winter Veggies, sweet peppers, spicy sesame sauce, chili oil, cilantro (labelled Vegan)",
-          "vegetarian_dish": "Vegetarian Steamed Bun, curry veggie filling, chili oil (also labelled Vegan)",
-          "price": "Belt noodles $17; steamed bun $5",
-          "url": "https://rosesdurham.com/menu/",
-          "notes": "121 N. Gregson St, Durham (Brightleaf District). Sat 11am-9:30pm. Site says 'Hours Vary' and menu changes daily; call 919-797-2233. No holiday closure notice found."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Historian walk",
-          "good_weather": "Take the 2 PM walk as planned.",
-          "rain": "Swap in the 2 PM Guided Spirits Tasting Tour at Liberty & Plenty Distillery (indoors, adults)."
-        }
-      ],
-      "practical_notes": [
-        "Suggested departure from Raleigh: about 8:45 AM.",
-        "The Durham Hotel's weekend brunch starts at 10:30 AM, so visit the market first.",
-        "Parking was not checked for this date.",
-        "Rose's says its hours vary; call 919-797-2233 before you go."
-      ],
-      "event_ids": [
-        "8c6a1cde1ae4",
-        "0f638f436b39",
-        "d877e38e1382",
-        "016e887ec784",
-        "7566b6b011ee",
-        "22a9c223385f"
-      ]
-    },
-    {
-      "id": "2026-W52-carrboro-kwanzaa",
-      "date": "2026-12-27",
-      "anchor_city": "Carrboro",
-      "title": "Carrboro and Chapel Hill on a rainy Sunday: brunch, the Ackland and a town Kwanzaa celebration",
-      "theme": "An indoor-first day of art and community",
-      "drive_time": "About 28 mi / 35-40 min from downtown Raleigh, 11 mi / 20 min from Durham. Drive times are straight-line estimates; no routing service was used.",
-      "weather": {
-        "summary": "Rain Showers Likely",
-        "temp_f": 50
-      },
-      "cost_range": "Events free or no price listed; meals about $35-$55 per person",
-      "overview": "Forecast: Rain Showers Likely, high near 50°F. Every stop is indoors: a satire exhibition at the Ackland, then Carrboro's Kwanzaa celebration at the Drakeford Library Complex.",
-      "schedule": {
-        "morning": [],
-        "afternoon": [
-          {
-            "time": "1:00 PM",
-            "title": "‘Laughing Matters: Social Satire from an Unruly Age’",
-            "event_id": "f5b844901591",
-            "location": "Ackland Art Museum, 101 S. Columbia Street, Chapel Hill, NC 27514",
-            "price": "unknown",
-            "notes": "Exhibition of social satire; the listing shows Sunday hours of 1-5 PM. Info: https://thetriangleweekender.com/event/laughing-matters-social-satire-from-an-unruly-age/2026-12-27/"
-          },
-          {
-            "time": "4:00 PM",
-            "title": "Town of Carrboro Kwanzaa Celebration",
-            "event_id": "c613680a87a7",
-            "location": "Drakeford Library Complex, 203 S. Greensboro St., Carrboro, NC 27510",
-            "price": "Free",
-            "notes": "Free town celebration, 4-7 PM. Info: https://triangleonthecheap.com/kwanzaa-carrboro/"
-          }
-        ],
-        "evening": [
-          {
-            "time": "8:00 PM",
-            "title": "Holiday Hangover Party with April and Carl",
-            "event_id": "8bcdd767489c",
-            "location": "Bar Mutiny, 2823 NC Hwy 54 W, Chapel Hill, NC, 27516",
-            "price": "Free",
-            "notes": "Optional after dinner. It starts at 4 PM and the listing gives no end time, so call first. Info: https://triangleonthecheap.com/bar-mutiny-chapel-hill/"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "Venable Bistro (weekend brunch)",
-          "city": "Carrboro",
-          "vegan_dish": "Banh mi with crispy tofu (labelled v, avn = read as 'available vegan'; ask for vegan version)",
-          "vegetarian_dish": "Vegetarian Benedict (labelled v)",
-          "price": "Banh mi $16; Vegetarian Benedict $17",
-          "url": "https://venablebistro.com/eat/brunch/",
-          "notes": "200 N. Greensboro St (Carr Mill), Carrboro. Sun brunch 10:30am-2pm. Site says menus change daily. no holiday notice found."
-        },
-        {
-          "slot": "lunch",
-          "place": "Mediterranean Deli, Bakery, and Catering",
-          "city": "Chapel Hill",
-          "vegan_dish": "Falafel, ground chickpeas, onions, parsley, spices, with tahini (labelled vegan on the site's catering menu; the dine-in menu has a Falafel Platter and Build Your Own Falafel Pita but no vegan labels)",
-          "vegetarian_dish": "Veggie Gyro (hummus, mixed garden vegetables, tabouli, feta)",
-          "price": "unknown (posted menu shows no prices)",
-          "url": "https://mediterraneandeli.com/-menu",
-          "notes": "410 W Franklin St, Chapel Hill 27516. Open daily 11am-9pm. Homepage still carries a line about waiting 'for our main location to re-open' although it lists this address as open daily; call (919) 967-2666 to confirm. no holiday notice found."
-        },
-        {
-          "slot": "dinner",
-          "place": "Pizzeria Mercato",
-          "city": "Carrboro",
-          "vegan_dish": "none labelled",
-          "vegetarian_dish": "Margherita pizza (tomato, fior di latte, basil, EVOO; meatless as described, not labelled)",
-          "price": "Margherita $15",
-          "url": "https://pizzeriamercatonc.com/food/",
-          "notes": "408 West Weaver St, Carrboro. Sun dinner 5pm, last seating 8:30pm. Holiday notice: closed 12/24 & 12/25, 'open for Regular Service 12/26 & 12/27', closed 12/28-1/6. Reservations recommended."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Between the museum and Carrboro",
-          "good_weather": "Walk or bike the mile or so west along Franklin and Main streets.",
-          "rain": "Drive or take a bus between the Ackland and Carrboro."
-        }
-      ],
-      "practical_notes": [
-        "Suggested departure from Raleigh: about 9:45 AM for a 10:30 brunch.",
-        "Pizzeria Mercato's own notice says it is open Dec 27 and then closed Dec 28-Jan 6. It recommends reservations.",
-        "Mediterranean Deli's site carries mixed messages about its main location; call (919) 967-2666 first.",
-        "Parking was not checked for this date."
-      ],
-      "event_ids": [
-        "f5b844901591",
-        "c613680a87a7",
-        "8bcdd767489c"
-      ]
-    },
-    {
-      "id": "2026-W52-raleigh-ujima-monday",
-      "date": "2026-12-28",
-      "anchor_city": "Raleigh",
-      "title": "Raleigh Monday: mill-pond hike, Ujima Kwanzaa celebration and a Hurricanes game",
-      "theme": "Nature in the morning, community in the afternoon, hockey at night",
-      "drive_time": "Yates Mill is about 6 mi / 15 min from downtown; Lenovo Center is about 5 mi / 15 min. Drive times are straight-line estimates; no routing service was used.",
-      "weather": {
-        "summary": "Sunny",
-        "temp_f": 53
-      },
-      "cost_range": "Hike and Kwanzaa celebration free; hockey ticket price not in our data; meals about $50-$70 per person",
-      "overview": "Forecast: Sunny, high near 53°F. Hike with a naturalist, hear the Ujima program downtown, then choose between the Hurricanes and a free comedy show.",
-      "schedule": {
-        "morning": [
-          {
-            "time": "10:00 AM",
-            "title": "Hike with a Naturalist",
-            "event_id": "5586f5bb373d",
-            "location": "Historic Yates Mill County Park, 4620 Lake Wheeler Rd., Raleigh, NC 27603",
-            "price": "Free",
-            "notes": "Guided hike, 10-11:30 AM. Check whether registration is needed. Info: https://triangleonthecheap.com/free-events-historic-yates-mill-county-park/"
-          }
-        ],
-        "afternoon": [
-          {
-            "time": "1:00 PM",
-            "title": "UJIMA: Roots, Culture & Community: Kwanzaa Celebration",
-            "event_id": "b6a5ac3677f4",
-            "location": "A.J. Fletcher Opera Theater, 2 East South Street, Raleigh, NC 27601",
-            "price": "Free",
-            "notes": "Free Kwanzaa program in the Fletcher Opera Theater, 1-4 PM. Eat lunch around noon or after the program. Info: https://www.martinmariettacenter.com/events/detail/ujima-roots-culture-community-kwanzaa-celebration"
-          }
-        ],
-        "evening": [
-          {
-            "time": "7:00 PM",
-            "title": "Tampa Bay Lightning vs. Carolina Hurricanes",
-            "event_id": "2b424f92d84d",
-            "location": "Lenovo Center, 1400 Edwards Mill Road, Raleigh, NC 27607",
-            "price": "unknown",
-            "notes": "Allow time for arena traffic after an early dinner. Info: https://www.lenovocenter.com/events/detail/tampa-bay-lightning-vs-carolina-hurricanes-9"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "The Morning Times",
-          "city": "Raleigh",
-          "vegan_dish": "none labelled",
-          "vegetarian_dish": "Breakfast Burrito (scrambled eggs, cotija, black beans, roasted jalapeno, salsa, sour cream, scallions; meatless as described, not labelled)",
-          "price": "Breakfast Burrito $11.25",
-          "url": "https://www.morningtimes-raleigh.com/menus",
-          "notes": "10 E. Hargett St, Raleigh 27601. Mon 7am-6pm, kitchen closes 5pm. Holiday notice: closed Christmas Day; NYE and New Year's Day 7am-6pm; nothing for Dec 28."
-        },
-        {
-          "slot": "lunch",
-          "place": "Sitti",
-          "city": "Raleigh",
-          "vegan_dish": "Falafel with Vegetables (labelled vegan)",
-          "vegetarian_dish": "Eggplant Kabobs over moujedra and sauteed kale (labelled vegetarian)",
-          "price": "Falafel with Vegetables $13.95; Eggplant Kabobs $14.95 (lunch menu)",
-          "url": "https://www.sitti-raleigh.com/menu/lunch",
-          "notes": "135 S. Wilmington St, Raleigh 27601. Mon 11am-9pm. Holiday notice: closed Christmas Day; NYE 11am-9pm; New Year's Day 11am-10pm; nothing for Dec 28."
-        },
-        {
-          "slot": "dinner",
-          "place": "Bida Manda",
-          "city": "Raleigh",
-          "vegan_dish": "Manda's Herb Salad with fried tofu (menu: 'fried tofu (vegan)')",
-          "vegetarian_dish": "Manda Amphone's Curry with pumpkin, jasmine rice (labelled GF/V; V = vegetarian)",
-          "price": "Herb Salad $26.90; Curry $25.90",
-          "url": "https://www.bidamanda.com/menu",
-          "notes": "222 South Blount St, Raleigh 27601. Mon 5pm-10pm. no holiday notice found."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Naturalist hike",
-          "good_weather": "Hike at Historic Yates Mill County Park.",
-          "rain": "Take a slower breakfast at The Morning Times and go straight to the Kwanzaa program."
-        },
-        {
-          "leg": "Evening",
-          "good_weather": "Hurricanes vs. Lightning at 7 PM.",
-          "rain": "Free Cosmic Chuckles stand-up at the Flying Saucer downtown, 7 PM, if you would rather not drive."
-        }
-      ],
-      "practical_notes": [
-        "Suggested start: breakfast downtown at 8:30 AM, then leave for Yates Mill by 9:35.",
-        "Dinner at Bida Manda starts at 5 PM; keep it under an hour and a quarter to make puck drop, or pick the comedy show, which is close by.",
-        "Parking was not checked for this date."
-      ],
-      "event_ids": [
-        "5586f5bb373d",
-        "b6a5ac3677f4",
-        "2b424f92d84d",
-        "40b761916288"
-      ]
-    },
-    {
-      "id": "2026-W52-durham-mamma-mia",
-      "date": "2026-12-29",
-      "anchor_city": "Durham",
-      "title": "Durham Tuesday: storytime, window displays and Mamma Mia! at DPAC",
-      "theme": "A theater night with an easy family-friendly lead-in",
-      "drive_time": "About 25 mi / 30-35 min from downtown Raleigh. Drive times are straight-line estimates; no routing service was used.",
-      "weather": {
-        "summary": "Sunny",
-        "temp_f": 52
-      },
-      "cost_range": "Storytime $10; DPAC listed at $50; meals about $35-$50 per person",
-      "overview": "Forecast: Sunny, high near 52°F. A light daytime plan, an early dinner on Main Street, and a 7:30 PM curtain.",
-      "schedule": {
-        "morning": [
-          {
-            "time": "10:30 AM",
-            "title": "StoryBins Sensory Storytime",
-            "event_id": "d7bbe1388624",
-            "location": "Daughters Coffee & Books, 5410 NC-55 AF, Durham, NC",
-            "price": "$10",
-            "notes": "Sensory storytime for young children on NC-55, south of downtown; skip it if you are not bringing kids. Info: https://thetriangleweekender.com/event/storybins-sensory-storytime-2/"
-          }
-        ],
-        "afternoon": [],
-        "evening": [
-          {
-            "time": "5:00 PM",
-            "title": "Weird Windows",
-            "event_id": "c1ffbeed4b9a",
-            "location": "Downtown Durham (various locations), Durham",
-            "price": "Free",
-            "notes": "See the storefront displays before or after dinner. Info: https://triangleonthecheap.com/weird-windows/"
-          },
-          {
-            "time": "7:30 PM",
-            "title": "‘Mamma Mia!’",
-            "event_id": "50c0ee483864",
-            "location": "Durham Performing Arts Center, 123 Vivian St / William V. \"Bill\" Bell Way, Durham, NC 27701",
-            "price": "$50",
-            "notes": "Curtain at 7:30 PM. Buy through DPAC; the $50 figure comes from the event listing. Info: https://thetriangleweekender.com/event/mamma-mia/2026-12-29/"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "Everything Bagels (Durham Food Hall)",
-          "city": "Durham",
-          "vegan_dish": "Lebanese Spiced Tofu bagel sandwich (labelled V = vegan)",
-          "vegetarian_dish": "Egg & Cheese bagel sandwich (scrambled egg, cheddar, miso butter; meatless as described, not labelled)",
-          "price": "Lebanese Spiced Tofu $12; Egg & Cheese $7.50",
-          "url": "https://www.everythingbagels.net/",
-          "notes": "530 Foster St Suite 1, Durham 27701. Tue 6:30am-1:30pm per vendor site; food hall page says daily 7am-2pm, so aim for 7am-1:30pm. no holiday notice found."
-        },
-        {
-          "slot": "lunch",
-          "place": "Alimentari at Mothers & Sons",
-          "city": "Durham",
-          "vegan_dish": "none labelled",
-          "vegetarian_dish": "Caprese sandwich (tomato, fresh mozzarella, basil, balsamico vecchio on house ciabatta; meatless as described, not labelled)",
-          "price": "unknown (no prices on menu page)",
-          "url": "https://www.mothersandsonsnc.com/menu",
-          "notes": "105 W. Chapel Hill St, Durham 27701. Lunch Mon-Fri 11am-3pm. no holiday notice found."
-        },
-        {
-          "slot": "dinner",
-          "place": "Luna Rotisserie and Taproom",
-          "city": "Durham",
-          "vegan_dish": "Chili Braised Jack Fruit with choice of two sides (labelled V+ = vegan)",
-          "vegetarian_dish": "Vegetarian empanadas, e.g. quinoa, black beans, sweet corn, pepper jack (listed under Vegetarian)",
-          "price": "Jack Fruit $16; empanada $5.50 each or two with a side $14.50",
-          "url": "https://www.lunarotisserie.com/hours",
-          "notes": "112 W Main St, Durham 27701. Open seven days 11am-9pm; suggest seating by about 5:30-6pm for a 7:30pm DPAC show. Menu PDF is labelled Spring 2026: https://www.lunarotisserie.com/s/Durham-Food-Spring-2026-4.pdf . no holiday notice found."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Window displays",
-          "good_weather": "Walk the downtown windows from 5 PM.",
-          "rain": "Go straight to dinner at Luna and arrive at DPAC early."
-        }
-      ],
-      "practical_notes": [
-        "Suggested departure from Raleigh: about 9:30 AM, or 3:30 PM for the evening only.",
-        "Sit down to dinner by 5:45 PM; Luna is a short walk from DPAC.",
-        "The FestiBull of Lights next to DPAC also runs tonight from 5:30 PM if you want lights instead of a sit-down dinner.",
-        "Parking was not checked for this date."
-      ],
-      "event_ids": [
-        "d7bbe1388624",
-        "c1ffbeed4b9a",
-        "50c0ee483864",
-        "b1ce947fee95"
-      ]
-    },
-    {
-      "id": "2026-W52-cary-skate-cinema",
-      "date": "2026-12-30",
-      "anchor_city": "Cary",
-      "title": "Cary Wednesday: outdoor skating, a downtown matinee and live jazz",
-      "theme": "A relaxed winter-break day with kids or without",
-      "drive_time": "About 10 mi / 20 min from downtown Raleigh, 20 mi / 30 min from Durham. Drive times are straight-line estimates; no routing service was used.",
-      "weather": {
-        "summary": "Sunny",
-        "temp_f": 49
-      },
-      "cost_range": "Skating $15-$20; film ticket prices not in our data; meals about $35-$50 per person",
-      "overview": "Forecast: Sunny, high near 49°F. Skate at Fenton, see an afternoon film at The Cary, then choose jazz or an evening screening.",
-      "schedule": {
-        "morning": [
-          {
-            "time": "10:30 AM",
-            "title": "Skate the Square at Fenton",
-            "event_id": "777537df6d85",
-            "location": "Fenton, 21 Fenton Main Street, Cary, NC 27511",
-            "price": "$15 – $20",
-            "notes": "The listing is all-day; check Fenton for session times. Info: https://thetriangleweekender.com/event/skate-the-square-at-fenton/2026-12-30/"
-          }
-        ],
-        "afternoon": [
-          {
-            "time": "2:00 PM",
-            "title": "The Cat in the Hat",
-            "event_id": "5df251535db4",
-            "location": "The Cary Theater, 122 E. Chatham St., Cary, NC 27511",
-            "price": "unknown",
-            "notes": "Matinee at the downtown Cary cinema. Info: https://thecarytheater.com/events/"
-          }
-        ],
-        "evening": [
-          {
-            "time": "7:00 PM",
-            "title": "Live Jazz in the Study",
-            "event_id": "c24ee8136079",
-            "location": "Peck & Plume, 301 South Academy St, Cary, NC 27511",
-            "price": "unknown",
-            "notes": "At Peck & Plume in The Mayton, 6-9 PM. Info: https://thetriangleweekender.com/event/live-jazz-in-the-study-3/"
-          }
-        ]
-      },
-      "food": [
-        {
-          "slot": "breakfast",
-          "place": "Peck & Plume (The Mayton)",
-          "city": "Cary",
-          "vegan_dish": "none labelled on breakfast menu",
-          "vegetarian_dish": "Avocado Toast (labelled NF, V)",
-          "price": "Avocado Toast $14",
-          "url": "https://www.peckandplume.com/menus/",
-          "notes": "301 S Academy St, Cary 27511. Breakfast Mon-Fri 7:00-10:30am. Site lists live jazz in the Study Wed Dec 30, 6-9pm; dinner alternative there (Mon-Thu 5-9pm) has Crispy Tofu labelled VG $21. no holiday notice found on hours."
-        },
-        {
-          "slot": "lunch",
-          "place": "Bosphorus Restaurant",
-          "city": "Cary",
-          "vegan_dish": "none labelled",
-          "vegetarian_dish": "Falafel Wrap (labelled Vegetarian)",
-          "price": "Falafel Wrap $8.95",
-          "url": "https://www.bosphorus-nc.com/lunchmenu",
-          "notes": "329-A N. Harrison Ave, Cary 27513. Wed lunch 11am-3pm (dinner 3-8:30pm). no holiday notice found."
-        },
-        {
-          "slot": "dinner",
-          "place": "Himalayan Nepali Cuisine",
-          "city": "Cary",
-          "vegan_dish": "Govi Maunchurian, batter-fried cauliflower appetizer (labelled Vegan)",
-          "vegetarian_dish": "Saag Paneer with rice (listed under Vegetarian Dishes)",
-          "price": "Govi Maunchurian $8.99; Saag Paneer $15.99 (also shown at $13.99 under Top Menu Items)",
-          "url": "https://himalayannepalicuisine.com/menu/",
-          "notes": "746-A East Chatham St, Cary 27511 (site says 'near Downtown Cary'). Wed dinner 5pm-9pm. no holiday notice found."
-        }
-      ],
-      "alternatives": [
-        {
-          "leg": "Skating",
-          "good_weather": "Skate outdoors at Fenton.",
-          "rain": "Spend longer over breakfast at Peck & Plume and start with the 2 PM film."
-        },
-        {
-          "leg": "Evening",
-          "good_weather": "Jazz at Peck & Plume.",
-          "rain": "Bitter Christmas at The Cary Theater, 7 PM (also indoors)."
-        }
-      ],
-      "practical_notes": [
-        "Suggested departure from Raleigh: about 8:45 AM; Peck & Plume serves weekday breakfast until 10:30 AM.",
-        "Fenton is a short drive from downtown Cary; the cinema and The Mayton are both on Academy Street or close to it.",
-        "Parking was not checked for this date."
-      ],
-      "event_ids": [
-        "777537df6d85",
-        "5df251535db4",
-        "c24ee8136079",
-        "9080df4a339f"
-      ]
-    },
-    {
-      "id": "2026-W52-raleigh-first-night",
+      "id": "2026-W53-raleigh-first-night",
       "date": "2026-12-31",
       "anchor_city": "Raleigh",
-      "title": "New Year's Eve in Raleigh: a noon countdown and First Night",
-      "theme": "One downtown day that works for early bedtimes and midnight crowds alike",
-      "drive_time": "Downtown Raleigh; about 25 mi / 30-35 min from Durham. Drive times are straight-line estimates; no routing service was used.",
+      "title": "New Year's Eve downtown: a noon countdown, then First Night Raleigh",
+      "theme": "Countdowns for early and late bedtimes, all in one walkable core",
+      "drive_time": "Downtown Raleigh is the starting point; everything is within about a mile. Drive times are straight-line estimates; no routing service was used.",
       "weather": {
-        "summary": "Mostly Sunny",
-        "temp_f": 48
+        "summary": "Sunny",
+        "temp_f": 50
       },
-      "cost_range": "Marbles $8.50-$12.50; First Night $17.33 (free for ages 5 and under); meals about $50-$65 per person",
-      "overview": "Forecast: Mostly Sunny, high near 48°F, dropping to about 25°F overnight. Count down at noon at Marbles, then use one First Night ticket for the children's celebration, the 6 PM People's Procession, the 7 PM early acorn drop and midnight.",
+      "cost_range": "$16 First Night ticket; $9.50 Marbles admission; meals about $35-$55 per person",
+      "overview": "Forecast: sunny, high near 50°F, falling to about 25°F overnight. Start with the kids' ball drop at Marbles, then move to Fayetteville Street for First Night.",
       "schedule": {
         "morning": [
           {
             "time": "10:00 AM",
-            "title": "Noon Year’s Eve",
-            "event_id": "fd35338175b5",
-            "location": "Marbles Kids Museum, 201 E. Hargett Street",
-            "price": "$8.50 – $12.50",
-            "notes": "Kids' countdown, 10 AM-2 PM. Info: https://thetriangleweekender.com/event/noon-years-eve/"
+            "title": "Noon Year's Eve at Marbles Kids Museum",
+            "event_id": "4aba23c91a42",
+            "location": "201 E Hargett St, Raleigh, NC, United States, 201 E Hargett St, Raleigh, NC 27601-1437, United States",
+            "price": "$9.50",
+            "notes": "Marbles Kids Museum's Noon Year's Eve party, 10 AM-2 PM; the ball drops at noon. Info: https://allevents.in/raleigh/noon-years-eve/200031270724352"
           }
         ],
         "afternoon": [
           {
             "time": "2:00 PM",
             "title": "First Night Raleigh 2027",
-            "event_id": "479f7aff1764",
-            "location": "Downtown Raleigh / City Plaza, 400 Fayetteville Street, Raleigh, NC 27601",
-            "price": "Ticket required (price unknown)",
-            "notes": "Children's celebration 2-7 PM on Fayetteville Street; music, comedy and rides run through midnight. Info: https://www.artsplosure.org/events"
+            "event_id": "74d9ee6e659f",
+            "location": "Fayetteville Street Venue, 0-500 Fayetteville St, Raleigh, NC",
+            "price": "$16",
+            "notes": "Outdoor music at City Plaza and the Children's Celebration start at 2 PM; the festival runs to midnight. Info: https://downtownraleigh.org/do/first-night-raleigh-2027"
           }
         ],
         "evening": [
@@ -544,15 +44,214 @@
             "event_id": "37b555b84a39",
             "location": "City of Raleigh Museum, 220 Fayetteville Street, Raleigh NC 27601",
             "price": "Free",
-            "notes": "Free museum programming, 6-9 PM; a warm indoor break. Info: https://thetriangleweekender.com/event/first-night-at-city-of-raleigh-museum/"
+            "notes": "Indoor warm-up stop, 6-9 PM. Info: https://raleighnc.gov/parks-and-recreation/events/first-night-city-raleigh-museum"
           },
           {
             "time": "7:00 PM",
-            "title": "Early countdown and acorn drop (included with First Night)",
-            "event_id": "479f7aff1764",
-            "location": "City Plaza, 400 Fayetteville St, Raleigh",
-            "price": "Included with First Night ticket",
-            "notes": "Laser light show follows. The midnight drop is at the same place."
+            "title": "First Night Raleigh: Early Acorn Drop & Countdown",
+            "event_id": "62db90361ce2",
+            "location": "City Plaza, 400 Fayetteville Street, Raleigh, NC 27601",
+            "price": "Ticket required (price unknown)",
+            "notes": "The 7 PM countdown, for anyone not staying until midnight. Info: https://www.artsplosure.org/events"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "The Morning Times",
+          "city": "Raleigh",
+          "vegan_dish": "none labelled",
+          "vegetarian_dish": "Breakfast Burrito (listed on the menu; not labelled vegetarian, so confirm the filling)",
+          "price": "unknown",
+          "url": "https://www.morningtimes-raleigh.com/menus",
+          "notes": "10 E. Hargett St, Raleigh 27601. Site: all items served daily 7am-5pm. No New Year's Eve change is posted."
+        },
+        {
+          "slot": "lunch",
+          "place": "Sitti",
+          "city": "Raleigh",
+          "vegan_dish": "Falafel with Vegetables (labelled vegan)",
+          "vegetarian_dish": "Baba Ghanouj (labelled vegetarian)",
+          "price": "Falafel $13.95; Baba Ghanouj $9.95",
+          "url": "https://www.sitti-raleigh.com/menu/lunch",
+          "notes": "135 S. Wilmington St, Raleigh 27601. Lunch hours and New Year's Eve hours are not stated on the lunch page; check before you go."
+        },
+        {
+          "slot": "dinner",
+          "place": "Irregardless",
+          "city": "Raleigh",
+          "vegan_dish": "Chilled Sesame Noodles (labelled vegan)",
+          "vegetarian_dish": "Tempura Oyster Mushroom (labelled vegetarian)",
+          "price": "$14 each",
+          "url": "https://www.irregardless.com/menu",
+          "notes": "901 W Morgan St, Raleigh 27603. Tue-Thu dinner 4:30pm-9pm; no New Year's Eve closure is posted. Book ahead."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Outdoor First Night stages",
+          "good_weather": "Stay outside at City Plaza between shows.",
+          "rain": "Move to indoor stops: the City of Raleigh Museum (6-9 PM) or the 7 PM Red Grant New Year's Eve show at Raleigh Improv in Cary (ticketed)."
+        }
+      ],
+      "practical_notes": [
+        "Suggested start: 9:45 AM at Marbles.",
+        "Dress for a drop from about 50°F to the 20s.",
+        "Parking and street closures were not checked."
+      ],
+      "event_ids": [
+        "4aba23c91a42",
+        "74d9ee6e659f",
+        "37b555b84a39",
+        "62db90361ce2",
+        "233a09a62785"
+      ]
+    },
+    {
+      "id": "2026-W53-durham-new-years-day",
+      "date": "2027-01-01",
+      "anchor_city": "Durham",
+      "title": "New Year's Day in Durham: brunch, Kwanzaa Fest and the FestiBull of Lights",
+      "theme": "A slow start, then culture and lights",
+      "drive_time": "About 21 mi / 30 min from downtown Raleigh. Drive times are straight-line estimates; no routing service was used.",
+      "weather": {
+        "summary": "Sunny",
+        "temp_f": 52
+      },
+      "cost_range": "Kwanzaa Fest free; FestiBull $12 in advance, $13 same day; meals about $40-$60 per person",
+      "overview": "Forecast: sunny, high near 52°F. Have brunch downtown, spend the early afternoon at the Kwanzaa festival, and finish at the ballpark lights on their second-to-last night.",
+      "schedule": {
+        "morning": [],
+        "afternoon": [
+          {
+            "time": "12:00 PM",
+            "title": "41st Kwanzaa Festival",
+            "event_id": "ed7ca0e85c89",
+            "location": "Durham Armory, 212 Foster Street, Durham, NC 27701",
+            "price": "Free",
+            "notes": "Performances, marketplace, art and food, noon-5:30 PM. Info: https://www.eventbrite.com/e/41st-kwanzaa-festival-tickets-2003535877744"
+          },
+          {
+            "time": "2:00 PM",
+            "title": "First Day Hike",
+            "event_id": "2895e2d65d29",
+            "location": "Eno River State Park - Fews Ford Access, 6131 Cole Mill Rd, Durham, NC 27705",
+            "price": "Free",
+            "notes": "Optional swap for the second half of the festival: a guided short or long hike, at Fews Ford, north-west of downtown. Info: https://www.discoverdurham.com/events/first-day-hike/"
+          }
+        ],
+        "evening": [
+          {
+            "time": "5:30 PM",
+            "title": "Festibull of Lights",
+            "event_id": "fd652fde8892",
+            "location": "Durham Bulls Athletic Park, 409 Blackwell St, Durham, NC 27701",
+            "price": "$12.00",
+            "notes": "Open 5:30-9 PM; the season ends January 2. Tickets are required for ages 3 and up. Info: https://triangleonthecheap.com/festibull-of-lights-durham-bulls-athletic-park/"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "The Durham Hotel (New Year's Day Brunch)",
+          "city": "Durham",
+          "vegan_dish": "Buttermilk Pancakes (menu: 'vegan available on request')",
+          "vegetarian_dish": "Open Face Frittata with tomato, onion, bell pepper and roasted red pepper sauce (meatless as described, not labelled vegetarian)",
+          "price": "unknown",
+          "url": "https://www.thedurham.com/events/new-years-day-brunch/",
+          "notes": "315 E. Chapel Hill St, Durham 27701. Fri Jan 1, 10:30am-2:30pm. Reservations strongly encouraged."
+        },
+        {
+          "slot": "lunch",
+          "place": "Food vendors at Kwanzaa Fest",
+          "city": "Durham",
+          "vegan_dish": "unknown",
+          "vegetarian_dish": "unknown",
+          "price": "unknown",
+          "url": "https://www.eventbrite.com/e/41st-kwanzaa-festival-tickets-2003535877744",
+          "notes": "The festival listing mentions food but gives no menu. Eat a full brunch first."
+        },
+        {
+          "slot": "dinner",
+          "place": "Luna Rotisserie and Taproom",
+          "city": "Durham",
+          "vegan_dish": "Chili Braised Jack Fruit with two sides (labelled V+ = vegan)",
+          "vegetarian_dish": "Chili-lime Glazed Cauliflower (labelled V = vegetarian)",
+          "price": "Jack Fruit $16; Cauliflower $11",
+          "url": "https://www.lunarotisserie.com/s/Durham-Food-Spring-2026-4.pdf",
+          "notes": "112 W Main St, Durham 27701. Site: open seven days, 11am-9pm; New Year's Day hours are not stated. The menu PDF is labelled Spring 2026."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Eno River hike",
+          "good_weather": "Leave the festival by 1:30 PM for the 2 PM hike.",
+          "rain": "Stay at the Kwanzaa festival, which is inside the Durham Armory."
+        }
+      ],
+      "practical_notes": [
+        "Suggested departure from Raleigh: 10:00 AM.",
+        "Many restaurants set their own New Year's Day hours, so call first.",
+        "The hike needs no registration; arrive early."
+      ],
+      "event_ids": [
+        "ed7ca0e85c89",
+        "2895e2d65d29",
+        "fd652fde8892"
+      ]
+    },
+    {
+      "id": "2026-W53-raleigh-history-hockey",
+      "date": "2027-01-02",
+      "anchor_city": "Raleigh",
+      "title": "Raleigh Saturday: Black history walk, Narnia at Meymandi, Hurricanes at night",
+      "theme": "History, orchestra and hockey",
+      "drive_time": "Downtown stops are walkable; Lenovo Center is about 6 mi west. Drive times are straight-line estimates; no routing service was used.",
+      "weather": {
+        "summary": "Mostly Sunny",
+        "temp_f": 57
+      },
+      "cost_range": "Tour $6-$17; Capitol free; concert and hockey tickets priced by seat; meals about $50-$70 per person",
+      "overview": "Forecast: mostly sunny, high near 57°F. A guided walk and the State Capitol fill the morning, the symphony's family concert is at 1 PM, and the Hurricanes play at 7 PM.",
+      "schedule": {
+        "morning": [
+          {
+            "time": "10:00 AM",
+            "title": "Downtown Raleigh Black History Tour",
+            "event_id": "f358ba1ce5a0",
+            "location": "Dr. M.T. Pope House Museum, 511 S Wilmington St, Raleigh, NC, NC 27601",
+            "price": "$6 – $17",
+            "notes": "90-minute walking tour from the Pope House. Info: https://thetriangleweekender.com/event/downtown-raleigh-black-history-tour/2027-01-02/"
+          }
+        ],
+        "afternoon": [
+          {
+            "time": "1:00 PM",
+            "title": "Epic Adventures from Narnia & More",
+            "event_id": "94a496aa5266",
+            "location": "Meymandi Concert Hall, 2 E South St, Raleigh, NC 27601",
+            "price": "unknown",
+            "notes": "A second performance is at 4 PM. Info: https://www.martinmariettacenter.com/events/detail/epic-adventures-from-narnia"
+          },
+          {
+            "time": "3:00 PM",
+            "title": "Free Guided Tour of N.C. State Capitol",
+            "event_id": "3abf30d7a988",
+            "location": "North Carolina State Capitol, 1 East Edenton Street, Raleigh, NC 27601",
+            "price": "Free",
+            "notes": "Free guided tours at 11 AM, 1 PM and 3 PM; the Capitol is open but its grounds are under repair. Info: https://triangleonthecheap.com/tours-north-carolina-state-capitol/"
+          }
+        ],
+        "evening": [
+          {
+            "time": "7:00 PM",
+            "title": "Nashville Predators vs. Carolina Hurricanes",
+            "event_id": "e76630474162",
+            "location": "Lenovo Center, 1400 Edwards Mill Road, Raleigh, NC 27607",
+            "price": "unknown",
+            "notes": "Info: https://www.lenovocenter.com/events/detail/nashville-predators-vs-carolina-hurricanes-6"
           }
         ]
       },
@@ -562,49 +261,343 @@
           "place": "Big Ed's City Market",
           "city": "Raleigh",
           "vegan_dish": "none labelled",
-          "vegetarian_dish": "Spinach, Mushroom & Cheddar omelet with side and toast or biscuit (meatless as described, not labelled)",
-          "price": "Omelet $12.25",
+          "vegetarian_dish": "Vegetable Omelet (not labelled vegetarian)",
+          "price": "$12.25",
           "url": "https://www.bigedsnc.com/menu",
-          "notes": "220 Wolfe St, Raleigh 27601. Thu 7am-2pm. Holiday notice: '12/31: Open' (no special hours stated)."
+          "notes": "220 Wolfe St, Raleigh 27601. Tue-Sun 7am-2pm."
         },
         {
           "slot": "lunch",
-          "place": "Gravy Italian-American Kitchen",
+          "place": "Sitti",
           "city": "Raleigh",
-          "vegan_dish": "none labelled among mains (only Sorbet is labelled vegan, $7.50, on the dinner menu)",
-          "vegetarian_dish": "Eggplant Pie (labelled vegetarian)",
-          "price": "Eggplant Pie $18.50",
-          "url": "https://www.gravyraleigh.com/menu/lunch",
-          "notes": "135 S. Wilmington St, Raleigh 27601. Holiday notice: New Year's Eve 11am-9pm."
+          "vegan_dish": "Falafel with Vegetables (labelled vegan)",
+          "vegetarian_dish": "Baba Ghanouj (labelled vegetarian)",
+          "price": "Falafel $13.95; Baba Ghanouj $9.95",
+          "url": "https://www.sitti-raleigh.com/menu/lunch",
+          "notes": "135 S. Wilmington St, Raleigh 27601. Lunch hours are not stated on the lunch page; confirm before you go."
         },
         {
           "slot": "dinner",
-          "place": "Irregardless",
+          "place": "Bida Manda",
           "city": "Raleigh",
-          "vegan_dish": "Mujaddara (labelled VG: beluga lentils, walnut muhamarra, jasmine rice, chutney, slaw, grilled pita)",
-          "vegetarian_dish": "Eggplant Tower (labelled VEG)",
-          "price": "Mujaddara $21; Eggplant Tower $19",
-          "url": "https://www.irregardless.com/menu",
-          "notes": "901 W Morgan St, Raleigh 27603 (west edge of downtown). Holiday notice: open Thu Dec 31, regular menu for lunch and dinner, reservations encouraged; regular Thu dinner hours 4:30-9pm. https://www.irregardless.com/holidays"
+          "vegan_dish": "Dad's Simple Fried Rice, ordered with 'vegetables (vegan)' (the option is labelled vegan, not the whole dish; confirm when ordering)",
+          "vegetarian_dish": "Pad Thai with 'Vegetables (GF/V)' (V = vegetarian on the menu key)",
+          "price": "Fried rice $23.90; Pad Thai $26.90",
+          "url": "https://www.bidamanda.com/menu",
+          "notes": "222 South Blount St, Raleigh 27601. Mon-Sat 5pm-10pm. Book the 5 PM seating to make a 7 PM puck drop."
         }
       ],
       "alternatives": [
         {
-          "leg": "Outdoor First Night stages",
-          "good_weather": "Follow the procession and the City Plaza main stage.",
-          "rain": "Use the indoor First Night venues: First Baptist Church for jazz and the Transfer Co. Ballroom for ComedyWorx."
+          "leg": "Walking tour",
+          "good_weather": "Take the 10 AM walk as planned.",
+          "rain": "Skip to the 11 AM indoor Capitol tour, then the 1 PM concert."
         }
       ],
       "practical_notes": [
-        "Suggested arrival downtown: about 9:30 AM.",
-        "Dress for a cold midnight: the overnight low is about 25°F.",
-        "Irregardless says it is open for dinner Dec 31 and encourages reservations; it is on the west edge of downtown.",
-        "Expect street closures around Fayetteville Street. Parking was not checked for this date."
+        "Suggested start: 8:45 AM at Big Ed's.",
+        "Allow about 25 minutes from dinner to Lenovo Center before a game.",
+        "Ticket prices for the concert and the game were not shown on the venue pages."
       ],
       "event_ids": [
-        "fd35338175b5",
-        "479f7aff1764",
-        "37b555b84a39"
+        "f358ba1ce5a0",
+        "94a496aa5266",
+        "3abf30d7a988",
+        "e76630474162"
+      ]
+    },
+    {
+      "id": "2026-W53-cary-kids-lanterns",
+      "date": "2027-01-02",
+      "anchor_city": "Cary",
+      "title": "Cary with kids: ice skating, The Cat in the Hat and giant lanterns",
+      "theme": "A full family Saturday that ends in lights",
+      "drive_time": "About 9 mi / 15-20 min from downtown Raleigh. Drive times are straight-line estimates; no routing service was used.",
+      "weather": {
+        "summary": "Mostly Sunny",
+        "temp_f": 57
+      },
+      "cost_range": "Skating $12-$18; film and lantern prices not listed here; meals about $30-$50 per person",
+      "overview": "Forecast: mostly sunny, high near 57°F, cooling to the low 30s at night. A skate session for under-7s, a matinee downtown, then the lantern festival.",
+      "schedule": {
+        "morning": [
+          {
+            "time": "10:00 AM",
+            "title": "Little Fentonians Skate the Square",
+            "event_id": "74756b13b697",
+            "location": "Fenton, 21 Fenton Main Street, Cary, NC 27511",
+            "price": "$12 – $18",
+            "notes": "For families with children younger than 7, 10-11 AM. Info: https://thetriangleweekender.com/event/little-fentonians-skate-the-square/2027-01-02/"
+          }
+        ],
+        "afternoon": [
+          {
+            "time": "1:00 PM",
+            "title": "The Cat in the Hat",
+            "event_id": "09d87a87ec59",
+            "location": "The Cary Theater, 122 E Chatham St, Cary, NC 27511",
+            "price": "unknown",
+            "notes": "Info: https://thecarytheater.com/event/the-cat-in-the-hat-4/the-cary/cary/"
+          }
+        ],
+        "evening": [
+          {
+            "time": "6:00 PM",
+            "title": "NC Chinese Lantern Festival",
+            "event_id": "123bb495a44e",
+            "location": "Koka Booth Amphitheatre, 8003 Regency Pkwy, Cary, NC 27518",
+            "price": "unknown",
+            "notes": "Open 6-10 PM; runs through January 10. Info: https://www.boothamphitheatre.com/nc-chinese-lantern-festival/"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "Peck & Plume (The Mayton)",
+          "city": "Cary",
+          "vegan_dish": "none labelled",
+          "vegetarian_dish": "Peck & Plume Porridge (labelled NF, V = vegetarian)",
+          "price": "$11",
+          "url": "https://www.peckandplume.com/menus/",
+          "notes": "301 S Academy St, Cary 27511. Sat-Sun brunch 8am-2pm."
+        },
+        {
+          "slot": "lunch",
+          "place": "Bosphorus Restaurant",
+          "city": "Cary",
+          "vegan_dish": "none labelled",
+          "vegetarian_dish": "Hummus (labelled vegetarian)",
+          "price": "$8.95",
+          "url": "https://www.bosphorus-nc.com/lunchmenu",
+          "notes": "329-A N. Harrison Ave, Cary 27513. Fri-Sat lunch 11am-2pm."
+        },
+        {
+          "slot": "dinner",
+          "place": "Himalayan Nepali Cuisine",
+          "city": "Cary",
+          "vegan_dish": "2 Vegetable Samosa (labelled vegan)",
+          "vegetarian_dish": "Nepali Tarkari with rice (listed under Vegetarian Dishes)",
+          "price": "Samosa $5.99; Tarkari $13.99",
+          "url": "https://himalayannepalicuisine.com/menu/",
+          "notes": "746-A East Chatham St, Cary 27511. Confirm Saturday dinner hours before you go."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Skating and lanterns",
+          "good_weather": "Both are outdoors; bring gloves and warm layers.",
+          "rain": "Start at brunch and keep the 1 PM film. Check the Koka Booth site for a weather closure before driving over."
+        }
+      ],
+      "practical_notes": [
+        "Suggested departure from Raleigh: 8:15 AM for brunch, or 9:30 AM for skating.",
+        "Buy lantern tickets in advance for a Saturday.",
+        "No lantern discounts apply through January 3."
+      ],
+      "event_ids": [
+        "74756b13b697",
+        "09d87a87ec59",
+        "123bb495a44e"
+      ]
+    },
+    {
+      "id": "2026-W53-chapel-hill-jazz-stars",
+      "date": "2027-01-03",
+      "anchor_city": "Chapel Hill",
+      "title": "Chapel Hill and Carrboro Sunday: jazz, satire, stars and strings",
+      "theme": "Four indoor stops, one easy corridor",
+      "drive_time": "About 24 mi / 35 min from downtown Raleigh. Drive times are straight-line estimates; no routing service was used.",
+      "weather": {
+        "summary": "Sunny",
+        "temp_f": 49
+      },
+      "cost_range": "Jazz free; quartet free-$40; planetarium price on its site; meals about $35-$55 per person",
+      "overview": "Forecast: sunny, high near 49°F. Live jazz over coffee, satirical prints at the Ackland, a planetarium winter show and an evening chamber concert.",
+      "schedule": {
+        "morning": [
+          {
+            "time": "11:00 AM",
+            "title": "Sunday Jazz at Lanza's Cafe",
+            "event_id": "b4b86fcd8512",
+            "location": "Lanza’s Cafe, 601 West Main Street #Suite C, Carrboro, NC 27510",
+            "price": "Free",
+            "notes": "11 AM-1 PM. Info: https://www.eventbrite.com/e/sunday-jazz-at-lanzas-cafe-tickets-2006630728526"
+          }
+        ],
+        "afternoon": [
+          {
+            "time": "1:00 PM",
+            "title": "‘Laughing Matters: Social Satire from an Unruly Age’",
+            "event_id": "844ffcc7f96e",
+            "location": "Ackland Art Museum, 101 S. Columbia St Chapel Hill, NC, NC",
+            "price": "unknown",
+            "notes": "The listing shows 1-5 PM. The museum site could not be read this run, so confirm hours. Info: https://thetriangleweekender.com/event/laughing-matters-social-satire-from-an-unruly-age/2027-01-03/"
+          },
+          {
+            "time": "3:00 PM",
+            "title": "The Longest Night: A Winter’s Tale",
+            "event_id": "7893e35e79c2",
+            "location": "Morehead Planetarium and Science Center, 250 E Franklin St, Chapel Hill, NC 27514",
+            "price": "unknown",
+            "notes": "Morehead Planetarium show. Info: https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-153/"
+          }
+        ],
+        "evening": [
+          {
+            "time": "7:30 PM",
+            "title": "UpClose Chamber Music: The Balourdet Quartet & Graeme Steele Johnson",
+            "event_id": "6b1746a3ab31",
+            "location": "CURRENT ArtSpace + Studio, 123 W Franklin St, Chapel Hill, NC 27516",
+            "price": "Free – $40",
+            "notes": "About 90 minutes. Info: https://thecot.org/event/01032027-balourdet/"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "Carolina Coffee Shop",
+          "city": "Chapel Hill",
+          "vegan_dish": "Avocado Toast (sliced avocado, arugula salad, lemon; not labelled vegan, so ask about the bread)",
+          "vegetarian_dish": "Eggs Jennifer (poached eggs, avocado, spinach, tomato, hollandaise; not labelled vegetarian)",
+          "price": "Avocado Toast $13; Eggs Jennifer $12",
+          "url": "https://www.carolinacoffeeshop.com/s/fall-2026-brunch-menu_-CCS.pdf",
+          "notes": "138 East Franklin St, Chapel Hill 27514. Open daily 8am-3pm."
+        },
+        {
+          "slot": "lunch",
+          "place": "Lanza's Cafe",
+          "city": "Carrboro",
+          "vegan_dish": "unknown",
+          "vegetarian_dish": "unknown",
+          "price": "unknown",
+          "url": "https://www.eventbrite.com/e/sunday-jazz-at-lanzas-cafe-tickets-2006630728526",
+          "notes": "601 W Main St Suite C, Carrboro 27510. The listing mentions food; the menu was not checked. Mediterranean Deli (410 W Franklin St, daily 11am-9pm) is an alternative."
+        },
+        {
+          "slot": "dinner",
+          "place": "Pizzeria Mercato",
+          "city": "Carrboro",
+          "vegan_dish": "none labelled",
+          "vegetarian_dish": "Margherita pizza (not labelled vegetarian)",
+          "price": "$15",
+          "url": "https://pizzeriamercatonc.com/food/",
+          "notes": "408 West Weaver St, Carrboro 27510. Sunday dinner from 5pm, last seating 8:30pm."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Walking between Franklin Street stops",
+          "good_weather": "The Ackland, Morehead and CURRENT are walkable from one parking spot.",
+          "rain": "All four stops are indoors; drive between Carrboro and Franklin Street."
+        }
+      ],
+      "practical_notes": [
+        "Suggested departure from Raleigh: 9:15 AM.",
+        "Eat by 5:30 PM to reach the 7:30 PM concert.",
+        "Parking near Morehead is free on Sundays according to the planetarium site."
+      ],
+      "event_ids": [
+        "b4b86fcd8512",
+        "844ffcc7f96e",
+        "7893e35e79c2",
+        "6b1746a3ab31"
+      ]
+    },
+    {
+      "id": "2026-W53-west-raleigh-tuesday",
+      "date": "2027-01-05",
+      "anchor_city": "Raleigh",
+      "title": "West Raleigh Tuesday: museum, winter garden walk and a film at the Rialto",
+      "theme": "A quiet weekday for grown-ups",
+      "drive_time": "Stops are within about 4 mi of downtown Raleigh. Drive times are straight-line estimates; no routing service was used.",
+      "weather": {
+        "summary": "Chance Rain Showers",
+        "temp_f": 52
+      },
+      "cost_range": "Museum free; garden tour $5 (members free); film $20.90; meals about $45-$65 per person",
+      "overview": "Forecast: a chance of rain showers, high near 52°F. Exhibits at the Gregg, a director-led walk through winter evergreens, then an NCModernist screening at the Rialto.",
+      "schedule": {
+        "morning": [
+          {
+            "time": "10:00 AM",
+            "title": "Community Stories: Sustaining North Carolina’s Black Heritage",
+            "event_id": "d914aafe9dd2",
+            "location": "Gregg Museum of Art & Design, 1903 Hillsborough Street Raleigh, NC 27607",
+            "price": "Free",
+            "notes": "Tuesday hours are 10 AM-5 PM. Info: https://gregg.arts.ncsu.edu/exhibitions/#upcoming"
+          }
+        ],
+        "afternoon": [
+          {
+            "time": "1:00 PM",
+            "title": "Plant-Lover's Tour: Evergreen Perennials",
+            "event_id": "9f24f676eaa4",
+            "location": "JC Raulston Arboretum, 4415 Beryl Road, Raleigh, NC 27606",
+            "price": "Free for JC Raulston Arboretum members, $5 for nonmembers",
+            "notes": "One-hour walk with arboretum director Mark Weathington. Info: https://calendar.ncsu.edu/event/plant-lovers-tour-3381"
+          }
+        ],
+        "evening": [
+          {
+            "time": "7:00 PM",
+            "title": "Sitting Still",
+            "event_id": "3be827644d2e",
+            "location": "The Rialto Theatre, 1620 Glenwood Ave, Raleigh, NC 27608",
+            "price": "$20.90",
+            "notes": "Doors 6:15 PM. Info: https://therialto.com/event/sitting-still/the-rialto-theatre/"
+          }
+        ]
+      },
+      "food": [
+        {
+          "slot": "breakfast",
+          "place": "The Morning Times",
+          "city": "Raleigh",
+          "vegan_dish": "none labelled",
+          "vegetarian_dish": "Breakfast Burrito (listed on the menu; not labelled vegetarian, so confirm the filling)",
+          "price": "unknown",
+          "url": "https://www.morningtimes-raleigh.com/menus",
+          "notes": "10 E. Hargett St, Raleigh 27601. Site: all items served daily 7am-5pm. "
+        },
+        {
+          "slot": "lunch",
+          "place": "Irregardless",
+          "city": "Raleigh",
+          "vegan_dish": "Chilled Sesame Noodles (labelled vegan on the dinner menu; confirm at lunch)",
+          "vegetarian_dish": "Tempura Oyster Mushroom (labelled vegetarian on the dinner menu; confirm at lunch)",
+          "price": "$14 each at dinner",
+          "url": "https://www.irregardless.com/menu",
+          "notes": "901 W Morgan St, Raleigh 27603. Tue-Fri lunch 11am-2:30pm."
+        },
+        {
+          "slot": "dinner",
+          "place": "Bida Manda",
+          "city": "Raleigh",
+          "vegan_dish": "Dad's Simple Fried Rice, ordered with 'vegetables (vegan)' (the option is labelled vegan, not the whole dish; confirm when ordering)",
+          "vegetarian_dish": "Pad Thai with 'Vegetables (GF/V)' (V = vegetarian on the menu key)",
+          "price": "Fried rice $23.90; Pad Thai $26.90",
+          "url": "https://www.bidamanda.com/menu",
+          "notes": "222 South Blount St, Raleigh 27601. Mon-Sat 5pm-10pm. Take the 5 PM seating to make the film."
+        }
+      ],
+      "alternatives": [
+        {
+          "leg": "Arboretum walk",
+          "good_weather": "Wear closed shoes; the tour is outdoors.",
+          "rain": "Call the arboretum about the tour, or stay longer at the Gregg, which is free and open until 5 PM."
+        }
+      ],
+      "practical_notes": [
+        "Suggested start: 9:00 AM at The Morning Times.",
+        "Leave Irregardless by 12:35 PM for the 1 PM tour.",
+        "Parking was not checked."
+      ],
+      "event_ids": [
+        "d914aafe9dd2",
+        "9f24f676eaa4",
+        "3be827644d2e"
       ]
     }
   ]
